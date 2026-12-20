@@ -1,0 +1,46 @@
+/* SlotsFree collections */
+.gameTile{position:relative;min-width:0;display:flex;flex-direction:column}
+.gameTile>.card{display:flex;flex:1;flex-direction:column;min-width:0}
+.gameTile>.card:focus-visible,.saveHeart:focus-visible,.saveFull:focus-visible{outline:3px solid #00634c;outline-offset:4px}
+.saveHeart{position:absolute;top:9px;right:9px;display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;box-shadow:0 2px var(--ink);font:700 24px/1 Arial;background:white;z-index:1}
+.saveHeart:hover,.saveFull:hover{background:#ffdfec}
+.saveHeart[aria-pressed=true],.saveFull[aria-pressed=true]{background:#ffaccc;color:var(--ink)}
+.saveFull{background:white;padding:9px 16px;box-shadow:0 2px var(--ink)}
+#gameTools{margin:12px 0}
+#games .facets{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}
+#games #resetGames{grid-column:1/-1;justify-self:end;width:auto;margin:0;font:700 14px Arial;background:#fff}
+#games #resetGames:hover,#third:hover{background:#ffe284}
+.finderHelp{font-size:15px;max-width:76ch}
+.shelfTabs,.shelfBar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.shelfTabs{margin:24px 0 32px}
+.shelfTabs a{border:var(--line);font-size:16px;font-weight:bold;text-decoration:none;background:white;padding:10px 18px;border-radius:24px;box-shadow:0 3px var(--ink)}
+.shelfTabs a[aria-current]{background:var(--green)}
+.shelfBar{justify-content:space-between}
+.shelfBar h2{margin:6px 0;font-size:clamp(23px,3vw,34px)}
+#historyToggle{display:flex;align-items:center;gap:12px;margin:16px 0;padding:16px;border:var(--line);border-radius:16px;background:#ffe284;font-weight:bold;font-size:15px}
+#historyToggle input{flex:none;width:21px;height:21px;accent-color:var(--ink)}
+#shelf{margin-bottom:32px}
+#shelf:empty{margin:0}
+#shelf .cover{background:#fff1b7}
+#shelf .cover img{width:100%;height:100%;object-fit:contain}
+#shelfNote{font-size:16px}
+#third{background:var(--green);box-shadow:0 3px var(--ink)}
+.choice{min-width:0;overflow-wrap:anywhere}
+.choice select{max-width:100%}
+@media(min-width:941px){
+ .pair.triple{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .triple .choice{padding:16px}
+ .triple .pairbody{flex-direction:column;align-items:flex-start;gap:6px}
+ .triple .pairbody img{width:100%;height:100px}
+ .triple .pairbody h2{font-size:24px}
+}
+@media(max-width:940px){.pair.triple{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ #games .facets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #games .facets select{font-size:14px;padding:0 5px}
+ .shelfTabs{gap:8px}
+ .shelfTabs a{font-size:14px;padding:9px 12px}
+ .saveHeart{width:36px;height:36px;top:6px;right:6px}
+ .gameTile .info{padding:12px}
+}
+@media(min-width:1200px) and (max-width:1340px){.hero h1{font-size:5.2vw}}

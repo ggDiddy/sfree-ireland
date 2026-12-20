@@ -7,7 +7,7 @@ if (filters) {
       button.setAttribute('aria-pressed', 'true');
       document.querySelectorAll('#originals .card').forEach(card => {
         const group = Number(card.dataset.game) < 2 ? 'classic' : 'special';
-        card.hidden = !['all', group].includes(button.dataset.filter);
+        card.parentElement.hidden = !['all', group].includes(button.dataset.filter);
       });
     };
   });
@@ -59,9 +59,40 @@ const studios = document.querySelector('.studios');
 if (studios) {
   studios.hidden = false;
   const search = studios.querySelector('input');
-  const games = document.querySelectorAll('.release');
+  const grid = document.querySelector('#catalogue');
+  const games = [...grid.querySelectorAll('.release')].map((link,index) => {
+    const tile=document.createElement('div');
+    tile.className='gameTile release';
+    link.classList.remove('release');
+    for(const [key,val] of Object.entries(link.dataset)) tile.dataset[key]=val;
+    tile.dataset.index=index;
+    tile.dataset.month=link.querySelector('small').textContent.trim().split(' ').pop();
+    tile.dataset.slug=link.getAttribute('href').split('.')[0];
+    link.replaceWith(tile);
+    tile.append(link);
+    return tile;
+  });
   const more = document.querySelector('#more');
-  const [rates, vol, kind] = studios.querySelectorAll('select');
+  const [rates, vol, kind, month, sort, scope] = studios.querySelectorAll('select');
+  for(const name of new Set(games.map(t=>t.dataset.month))) month.add(new Option(name,name));
+  let saved=[];
+  function reorder(){
+    const title = c => c.querySelector('strong').textContent;
+    games.sort((a,b)=>{
+      const diff = Number(a.dataset.index)-Number(b.dataset.index);
+      if(sort.value==='old')return -diff;
+      if(sort.value==='az'||sort.value==='za')return title(a).localeCompare(title(b),'en')*(sort.value==='az'?1:-1);
+      return diff;
+    });
+    grid.append(...games);
+    // Let the existing placement observer recalculate the first visible row.
+    for(const tile of games) tile.hidden = true;
+    resetResults();
+  }
+  window.addEventListener('sf-saved', e=>{
+    saved=e.detail;
+    if(scope.value)filterReleases();
+  });
   const band = rate => rate < 94 ? 1 : rate < 96 ? 2 : rate < 97 ? 3 : 4;
   let limit = 12;
   const normalise = text => text.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g,' ').trim();
@@ -73,7 +104,8 @@ if (studios) {
       const title = normalise(card.querySelector('strong').textContent);
       const values = card.dataset.rates.split(',').filter(rate => !rates.selectedIndex || band(Number(rate)) === rates.selectedIndex);
       card.querySelector('.metrics span').textContent = values.map(x => x + '%').join(' · ');
-      const matched = values.length && (!kind.value || card.dataset.kind === kind.value)
+      const matched = (!month.value || month.value===card.dataset.month)
+        && (!scope.value || saved.includes(card.dataset.slug)) && values.length && (!kind.value || card.dataset.kind === kind.value)
         && (!vol.value || card.dataset.vol.split('|').includes(vol.value)) && (studio === 'all' || card.dataset.studio === studio) && title.includes(query);
       if (matched) count++;
       card.hidden = !matched || count > limit;
@@ -89,7 +121,7 @@ if (studios) {
     limit += 12;
     filterReleases();
     const next = [...games].find(card => !card.hidden && !visible.has(card));
-    next?.focus({preventScroll:true});
+    next?.querySelector('a').focus({preventScroll:true});
     next?.scrollIntoView({block:'start'});
   };
   function resetResults() {
@@ -103,12 +135,13 @@ if (studios) {
       resetResults();
     };
   });
-  for (const select of [rates, vol, kind]) select.onchange = resetResults;
+  for (const select of [rates, vol, kind, month, scope]) select.onchange = resetResults;
   studios.querySelector('#resetGames').onclick = () => {
-    search.value = '';
-    for (const select of [rates, vol, kind]) select.selectedIndex = 0;
+    search.value = ''; sort.selectedIndex=0; reorder();
+    for (const select of [rates, vol, kind, month, scope]) select.selectedIndex = 0;
     studios.querySelector('[data-id="all"]').click();
   };
+  sort.onchange = reorder;
   search.oninput = resetResults;
   filterReleases();
 }

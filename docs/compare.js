@@ -566,7 +566,29 @@ const slotRecords = {
   ]
  }
 };
-const picks = [...document.querySelectorAll('.choice select')];
+let picks = [...document.querySelectorAll('.choice select')];
+const pair=document.querySelector('.pair');
+const third=document.querySelector('#third');
+third.hidden=false;
+function resize(count) {
+  if(count===3 && picks.length===2){
+    const panel=picks[1].closest('.choice').cloneNode(true);
+    panel.className='choice pink';
+    const label=panel.querySelector('label');
+    label.htmlFor='slot3';
+    label.textContent='Slot 3';
+    const select=panel.querySelector('select');
+    select.id='slot3';
+    select.value=Object.keys(slotRecords).find(id=>!picks.some(p=>p.value===id));
+    pair.append(panel);
+    picks.push(select);
+  } else if(count===2 && picks.length===3){
+    picks.pop().closest('.choice').remove();
+  }
+  pair.classList.toggle('triple',count===3);
+  third.textContent=count===3?'Remove third slot':'Add a third slot +';
+  third.setAttribute('aria-expanded',String(count===3));
+}
 const share = document.querySelector('#sharePair');
 const note = document.querySelector('#shareStatus');
 const euro = new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'});
@@ -584,20 +606,23 @@ function showPair() {
     fields[1].textContent = g.vol;
     fields[2].textContent = g.rates.map(x => euro.format(100-x)).join(' · ');
   });
-  const overlap = items[0].rates.filter(x => items[1].rates.some(y => Number(y) === Number(x)));
-  document.querySelector('#pairInfo').textContent = values[0]===values[1] ? 'Same slot selected twice. Choose another title to compare.' : overlap.length ? 'Shared RTP versions: '+overlap.join('% · ')+'%.' : 'These slots have no listed RTP percentage in common.';
+  const overlap = items[0].rates.filter(x => items.slice(1).every(item=>item.rates.some(y => Number(y) === Number(x))));
+  document.querySelector('#pairInfo').textContent = new Set(values).size<values.length ? 'Repeated slot. Choose distinct titles to compare.' : overlap.length ? 'Shared RTP versions: '+overlap.join('% · ')+'%.' : 'These slots have no listed RTP percentage in common.';
   note.textContent = '';
   share.hidden = false;
 }
 function restorePair(){
   const keys = location.hash.slice(1).split(',');
+  resize(Object.hasOwn(slotRecords,keys[2])?3:2);
   picks.forEach((p,i) => {if(Object.hasOwn(slotRecords,keys[i])) p.value=keys[i]});
   showPair();
 }
-picks.forEach(p => p.onchange = () => {
+function updatePair() {
   location.hash = picks.map(x => x.value).join(',');
   showPair();
-});
+}
+pair.addEventListener('change',updatePair);
+third.onclick=()=>{resize(picks.length===2?3:2);updatePair();};
 addEventListener('hashchange',restorePair);
 share.onclick = async () => {
   const url = location.href.split('#')[0]+'#'+picks.map(x => x.value).join(',');
