@@ -1,0 +1,34 @@
+:root{--rail:236px}
+.skip-main{position:fixed;top:-100px;left:8px;z-index:100;background:white;padding:10px}
+.skip-main:focus{top:8px}
+.compact-head,.rail-head button{display:none}
+.rail{display:flex;flex-direction:column;background:#fff;color:var(--ink);height:100%;overflow:auto;overscroll-behavior:contain;padding:0 15px}
+#desktop-rail{position:fixed;inset:0 auto 0 0;width:var(--rail);border-right:var(--line);z-index:10}
+.rail-head,.compact-head{align-items:center;justify-content:space-between}
+.rail-head{display:flex;padding:21px 5px 16px;border-bottom:1px solid #dedfe4}
+.rail-head .logo img{width:187px}
+.rail nav{display:grid;grid-template-columns:100%;gap:4px;width:100%;margin:0 0 24px;order:0}
+.rail-title{font:800 11px/1.3 Arial;letter-spacing:1.55px;text-transform:uppercase;color:#626477;margin:23px 13px 6px}
+.rail nav a,.rail-base a,.rail-base>span{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid transparent;border-radius:12px;font:700 15px/20px Arial;text-decoration:none}
+.rail nav a:hover,.rail-base a:hover{color:var(--ink);background:#e2faf1;text-decoration:none}
+.rail nav a[aria-current]{background:var(--green);border:var(--line);box-shadow:0 2px var(--ink)}
+.rail-base{border-top:1px solid #dedfe4;margin-top:auto;padding:12px 0}
+.rail-base>span{color:#53566a;font-size:14px}
+.age{display:grid;place-items:center;flex:none;width:36px;height:36px;border:var(--line);border-radius:50%;font:bold 13px Arial;text-decoration:none}
+.rail-base .age{height:30px;width:30px;font-size:11px;background:#ffe284}
+#drawer{margin:0;padding:0;width:min(306px,91vw);height:100%;max-height:none;max-width:none;border:0;border-right:var(--line);color:var(--ink)}
+#drawer::backdrop{background:#12142799}
+body:has(#drawer[open]){overflow:hidden}
+.rail button,.compact-head button{padding:10px;border-radius:12px;background:white}
+.rail button:hover,.compact-head button:hover{background:var(--green)}
+@media(min-width:1200px){body{padding-left:var(--rail)}}
+@media(max-width:1199px){
+.compact-head{display:flex;padding:10px 4%;background:white}
+.compact-head .logo img{width:min(51vw,196px)}
+.rail-head button{display:flex}
+.rail-head .logo img{width:min(50vw,182px)}
+#desktop-rail{position:static;width:auto;border:0}
+#desktop-rail .rail-head,.compact-head button{display:none}
+.js-rail .compact-head button{display:flex}
+.js-rail #desktop-rail{display:none}
+}
