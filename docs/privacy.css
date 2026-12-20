@@ -1,0 +1,10 @@
+#cookieSettings{font:inherit;font-weight:bold;color:inherit;padding:5px 10px;border:1px solid currentColor}
+#sfConsent{position:fixed;inset:auto 18px 18px auto;width:min(438px,calc(100% - 36px));max-height:85dvh;overflow:auto;z-index:1000;border:var(--line);border-radius:20px;box-shadow:0 5px var(--ink),0 12px 40px #16182a26;background:#fffdf6;color:var(--ink);padding:21px;text-align:left}
+#sfConsent h2{display:flex;align-items:center;gap:10px;font-size:23px;margin:0;line-height:1.2}
+#sfConsent p{font-size:15px;line-height:1.45;margin:12px 0 16px}
+#sfConsent div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sfConsent button{border:var(--line);border-radius:14px;background:white;padding:11px 6px;min-height:44px;font:bold 15px Arial;box-shadow:0 2px var(--ink)}
+#sfConsent button:hover,#sfConsent button:focus-visible{background:var(--green)}
+#sfConsent button[aria-pressed=true]{background:#ffe284}
+#sfConsent a{font-weight:bold}
+@media(max-width:480px){#sfConsent{inset:auto 10px 12px;width:auto;padding:16px}#sfConsent button{font-size:14px}}
