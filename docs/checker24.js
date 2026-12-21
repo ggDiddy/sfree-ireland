@@ -57,6 +57,8 @@
  studio.addEventListener('change',render);
  for(const b of choices)b.addEventListener('click',()=>{mode=b.dataset.mode;render()});
  get('reset').addEventListener('click',()=>{
+  const url=new URL(location.href);
+  if(url.searchParams.has('game')){url.searchParams.delete('game');history.replaceState(history.state,'',url.href);}
   min.value='96';studio.value='';query.value='';mode='any';render();min.focus();
  });
  download.addEventListener('click',()=>{
@@ -70,5 +72,7 @@
   document.body.append(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(a.href),30000);
  });
+ const preset=new Map([["3-cursed-chests-hold-win", "3 Cursed Chests: Hold & Win"], ["arizona-james-and-the-lost-relics", "Arizona James and The Lost Relics"], ["big-bass-cluster-catch", "Big Bass Cluster Catch"], ["buried-by-night", "Buried by Night"], ["coffee-dealer", "Coffee Dealer"], ["croco-clover", "Croco Clover"], ["death-becomes-you", "Death Becomes You"], ["demonic-dolls", "Demonic Dolls"], ["donny-dough-og", "Donny Dough OG"], ["double-mummy-s-jewels-1000", "Double Mummy’s Jewels 1000"], ["dr-zappo", "Dr Zappo"], ["eclipse-princess", "Eclipse Princess"], ["epic-sixsixsix", "Epic SixSixSix"], ["epic-ze-zeus", "Epic Ze Zeus"], ["fender-bender-clusterbreaker", "Fender & Bender ClusterBreaker"], ["fist-of-destruction-megamultiplier", "Fist of Destruction Megamultiplier"], ["genie-triple-wish", "Genie Triple Wish!"], ["ghost-vision", "Ghost Vision"], ["great-game-rockies", "Great Game Rockies"], ["great-game-serengeti", "Great Game Serengeti"], ["great-great-ghosts", "Great Great Ghosts"], ["grug-make-fire", "Grug Make Fire"], ["hacked-hand-of-anubis", "HACKED Hand of Anubis"], ["hellmageddon", "Hellmageddon"], ["le-bandit-hold-win", "Le Bandit Hold & Win"], ["le-clubber", "Le Clubber"], ["le-football-fan", "Le Football Fan"], ["le-gift-grabber", "Le Gift Grabber"], ["le-hooligan", "Le Hooligan"], ["le-prechaun", "Le Prechaun"], ["le-santa-hold-win", "Le Santa Hold & Win"], ["le-sortudo", "Le Sortudo"], ["le-vampire", "Le Vampire"], ["lead-for-lunch", "Lead for Lunch"], ["magic-piggy-og", "Magic Piggy OG"], ["man-vs-ape", "Man vs Ape"], ["marlin-masters-og", "Marlin Masters OG"], ["max-win-machine", "Max Win Machine"], ["minted-mike", "Minted Mike"], ["nitro-nights", "Nitro Nights"], ["red-hot-chili-clovers", "Red Hot Chili Clovers"], ["red-rascal", "Red Rascal"], ["sand-and-ashes", "Sand and Ashes"], ["starlight-princess-pop", "Starlight Princess POP"], ["supreme-zeus", "Supreme Zeus"], ["sweet-bonanza-xmas-2500", "Sweet Bonanza Xmas 2500"], ["the-jade-path-hold-win", "The Jade Path Hold & Win"], ["wicked-grin", "Wicked Grin"], ["xmas-guardians-megaways", "Xmas Guardians Megaways"]]).get(new URLSearchParams(location.search).get('game'));
+ if(preset){query.value=preset;studio.value='';}
  render();get('panel').hidden=false;download.hidden=false;
 })();

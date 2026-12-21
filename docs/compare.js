@@ -1151,7 +1151,7 @@ function showPair() {
     panel.querySelector('h2').textContent = g.name;
     panel.querySelector('a').href = !g.reference ? values[i]+'.html' : 'all-games.html#'+values[i];
     const fields = panel.querySelectorAll('dd');
-    fields[0].textContent = g.rates.join('% · ')+'%';
+    fields[0].textContent = g.rates.join('% · ')+'%'+(values[i]==='starlight-princess-pop'?' (94.47% disputed, see game page)':'');
     fields[1].textContent = g.vol;
     fields[2].textContent = g.rates.map(x => euro.format(100-x)).join(' · ');
   });
