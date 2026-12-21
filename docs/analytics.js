@@ -90,7 +90,7 @@
     if(button.dataset.save && button.getAttribute('aria-pressed')==='true')
       send('add_favourite',{game_id:button.dataset.save});
     if(button.id==='third') compare();
-    if(button.id==='resetGames')clearTimeout(pending);
+    if(button.id==='resetGames' || button.closest('#finder') && button.type==='reset')clearTimeout(pending);
   });
   function compare(){
     const values=Array.from(document.querySelectorAll('.choice select'),x=>x.value);
@@ -98,10 +98,15 @@
       send('compare_slots',{slot_count:values.length,slot_1:values[0],slot_2:values[1],slot_3:values[2]||'none'});
   }
   document.addEventListener('change',e=>{if(e.target.matches('.choice select'))compare();});
-  document.querySelector('.studios input[type=search]')?.addEventListener('input',e=>{
+  document.querySelector('.studios input[type=search], #finder input[type=search]')?.addEventListener('input',e=>{
     clearTimeout(pending);
     if(active && e.target.value.trim().length>=2)
-      pending=setTimeout(()=>send('game_search'),800);
+      pending=setTimeout(()=>{
+        const finder = !!e.target.closest('#finder');
+        const count = finder ? document.querySelectorAll('.row16:not([hidden])').length :
+          Number(document.getElementById('count')?.textContent.match(/of (\d+)/)?.[1] || 0);
+        send('game_search',{search_surface:finder?'finder':'home',result_count:count});
+      },800);
   });
   apply(read());
 })();

@@ -9,8 +9,9 @@
       let count=0;
       const params=new URLSearchParams(new FormData(form));
       const terms=clean(params.get('q')).split(' ');
+      const compact=terms.filter(t=>t!=='demo').join('');
       rows.forEach((row,i)=>{
-        row.hidden=!(terms.every(t=>matches[i].includes(t)) &&
+        row.hidden=!((terms.every(t=>matches[i].includes(t)) || (compact.length>=4 && (!terms.includes('demo') || row.dataset.access==='Demo panel') && clean(row.querySelector('h2').textContent).replace(/ /g,'').includes(compact))) &&
           ['access','vol','studio','versions'].every(k=>!params.get(k)||params.get(k)===row.dataset[k]));
         if(!row.hidden) count++;
       });

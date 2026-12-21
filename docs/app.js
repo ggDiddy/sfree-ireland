@@ -98,7 +98,8 @@ if (studios) {
   const normalise = text => text.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g,' ').trim();
   function filterReleases() {
     const studio = studios.querySelector('[aria-pressed=true]').dataset.id;
-    const query = normalise(search.value);
+    const query = normalise(search.value).replace(/(?:^| )demo$/, '').trim();
+    const compactQuery = query.replace(/ /g, '');
     let count = 0;
     for (const card of games) {
       const title = normalise(card.querySelector('strong').textContent);
@@ -106,7 +107,7 @@ if (studios) {
       card.querySelector('.metrics span').textContent = values.map(x => x + '%').join(' · ');
       const matched = (!month.value || month.value===card.dataset.month)
         && (!scope.value || saved.includes(card.dataset.slug)) && values.length && (!kind.value || card.dataset.kind === kind.value)
-        && (!vol.value || card.dataset.vol.split('|').includes(vol.value)) && (studio === 'all' || card.dataset.studio === studio) && title.includes(query);
+        && (!vol.value || card.dataset.vol.split('|').includes(vol.value)) && (studio === 'all' || card.dataset.studio === studio) && (title.includes(query) || (compactQuery.length >= 4 && title.replace(/ /g, '').includes(compactQuery)));
       if (matched) count++;
       card.hidden = !matched || count > limit;
     }
