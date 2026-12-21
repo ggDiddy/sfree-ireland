@@ -1,0 +1,13 @@
+.rtbox{background:#e2f9ef;border:2px solid #16182a;box-shadow:0 4px #16182a;border-radius:18px;padding:clamp(15px,3vw,28px);margin:30px 0}
+.rtbox h2{margin-top:0;font-size:24px}.rtbox p:last-child{margin-bottom:0}
+.rtgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px}
+.rtgrid label{font-size:15px;font-weight:bold;min-width:0}
+.rtgrid input,.rtgrid select{display:block;box-sizing:border-box;width:100%;font-family:inherit;font-size:16px;background:white;color:#16182a;border:2px solid;border-radius:9px;padding:11px 8px;min-height:48px}
+.rtbox output,#filters output{display:block;font-weight:bold;font-size:16px;margin:12px 0}
+.rtrows{max-height:58vh;overflow:auto;border:2px solid;border-radius:12px;background:white}
+.rtrows table{font-size:15px;line-height:1.45;width:100%;border-spacing:0;text-align:left;table-layout:fixed}
+.rtrows th,.rtrows td{padding:10px 8px;overflow-wrap:anywhere;vertical-align:top;border-bottom:1px solid #ccc}
+.rtrows thead th{position:sticky;top:0;background:#14192b;color:white}
+.rtrows th:first-child{width:44%}.rtrows th:last-child{width:19%}.rtrows small{display:block;font-weight:400}.rtrows tr:nth-child(even){background:#f6faf8}.rtrows tr[hidden]{display:none}
+.prose .rtcredit{border-top:1px solid #aaa;margin-top:35px;padding-top:16px;font-size:15px}
+@media(max-width:520px){.rtrows table{font-size:14px}.rtrows td,.rtrows th{padding:9px 4px}.rtrows small{font-size:12px}.rtrows th:last-child{width:22%}}
