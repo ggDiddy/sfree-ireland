@@ -1,0 +1,68 @@
+.hero16,.block16,.review16 .studioPair>div,.calendar16{border:var(--line);border-radius:20px;box-shadow:0 4px var(--ink);padding:clamp(18px,3vw,36px)}
+.hero16{background:radial-gradient(circle,#16182a18 1px,transparent 1.5px) right top/13px 13px,#ffe48b;margin:18px 0 32px}
+.hero16 h1{font-size:clamp(36px,5.5vw,68px);letter-spacing:-.055em;line-height:1.04;margin:12px 0}
+.hero16 p{max-width:670px;font-size:18px;line-height:1.48}
+.label16{font:900 12px/1.5 Arial;letter-spacing:1.6px}
+.studioPair,.filter16,.row16,.identity16,.date16{display:grid;align-items:center;gap:16px}
+.studioPair{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;margin:22px 0 30px}
+.block16,.review16 .studioPair>div{background:#b4f3df;padding:21px}
+.block16:last-child,.review16 .studioPair>div:last-child{background:#ffdfad}
+.block16{font-size:22px;font-weight:bold;text-decoration:none}
+.block16:hover{text-decoration:underline}
+.block16 small{display:block;font-size:16px}
+.review16 .studioPair p{font-size:16px;margin:6px 0 0}
+.filter16{grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:12px}
+.filters16{display:flex;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.filters16 b{padding-bottom:10px}
+.filter16 label,.filters16 label{font-weight:bold;font-size:15px;min-width:0}
+.filter16 :is(input,select,button),.filters16 select{display:block;border:var(--line);color:var(--ink);background:white;min-width:0;border-radius:12px;padding:10px;width:100%;height:46px;font:16px Arial;margin-top:5px}
+.filter16 button{background:var(--green);font-weight:bold}
+.hint16{font-size:15px;max-width:850px}
+#total16{font-weight:bold}
+.list16{border-top:var(--line)}
+.row16{grid-template-columns:1.25fr 1.3fr 1fr 106px;scroll-margin-top:95px;padding:18px 8px;border-bottom:1px solid #ccc9bc;overflow-wrap:anywhere;font-size:15px}
+.row16:target{background:#fff0b5;outline:var(--line)}
+.identity16{grid-template-columns:62px minmax(0,1fr);gap:12px}
+.identity16 h2{font-size:20px;letter-spacing:-.035em;margin:4px 0;line-height:1.13}
+.identity16 small{font-weight:bold;font-size:12px;color:#475164}
+.identity16 img,.num{width:62px;height:62px;border:var(--line);border-radius:14px;object-fit:contain;background:var(--ink)}
+.num{display:grid;place-items:center;font:bold 24px Arial;letter-spacing:-1px;background:linear-gradient(135deg,#ffffff60 50%,transparent 50%),var(--tile);box-shadow:0 3px var(--ink)}
+.n0{--tile:#ffb1c2}.n1{--tile:#7ce6c6}.n2{--tile:#ffe284}.n3{--tile:#c0ccff}
+.actions16{display:flex;flex-direction:column;font-weight:bold}
+.actions16 a{padding:5px 0}
+.row16 p{margin:0}
+.calendar16{margin:40px 0;background:white;scroll-margin-top:92px}
+.calendar16 h2{font-size:clamp(28px,4vw,48px);margin:8px 0}
+.month16{padding:0}
+.month16 summary{padding:15px 0;font-weight:bold;cursor:pointer}
+.month16 summary span{float:right;border-radius:20px;background:#ffe48b;padding:0 12px;font-size:16px}
+.month16[open] summary span{background:var(--green)}
+.date16{grid-template-columns:72px 1fr auto;text-decoration:none;border-top:1px solid #dedde2;padding:13px 8px}
+.date16:hover,.row16:hover{background:#e2faf1}
+.date16 time{font-weight:bold;font-size:14px}
+.choice select,.choice,.choice h2{min-width:0;overflow-wrap:anywhere}
+@media(max-width:980px){
+.row16{grid-template-columns:1fr 1fr}
+.filter16{grid-template-columns:repeat(2,minmax(0,1fr))}
+.actions16{flex-direction:row;gap:16px;flex-wrap:wrap}
+.actions16 a{padding:11px 0}
+}
+@media(max-width:650px){
+.studioPair,.row16{grid-template-columns:1fr}
+.row16{gap:9px;padding:18px 5px}
+.filter16 label:first-child,.filter16 button{grid-column:1/-1}
+.filter16{gap:9px}
+.filter16 label{font-size:13px}
+.date16{grid-template-columns:52px 1fr;gap:3px 8px;padding:11px 0}
+.date16 small{grid-column:2}
+.copy.reading{font-size:17px;margin:34px auto;overflow-wrap:anywhere}
+.copy.reading h2{font-size:26px;margin-top:26px}
+.copy.reading summary{line-height:1.35}
+.copy.reading .btn{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.gamehead .game-cover{max-height:142px}
+.gamehead h1{font-size:clamp(30px,8vw,40px)}
+.wrap .figures{gap:10px}
+.figures>div{padding:14px}
+.grid.related .info{overflow-wrap:anywhere}
+.grid.related .info .metrics{font-size:13px}
+}
