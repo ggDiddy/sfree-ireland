@@ -45,7 +45,11 @@ const casinoPartner = {
     label.textContent = 'PREVIEW ONLY · ADVERTISEMENT · 18+';
     action.setAttribute('aria-disabled','true');
   } else {
-    action.href = partner.affiliateUrl;
+    // Placement only. Never copy visitor parameters or identifiers.
+    const destination = new URL(partner.affiliateUrl);
+    const placement = slug ? slug.replace(/-/g, '_') : 'home';
+    destination.searchParams.set('payload', 'sf_' + placement);
+    action.href = destination.href;
   }
   spot.hidden = false;
   if (!slug) {
