@@ -573,7 +573,8 @@ const slotRecords = {
    "96.23",
    "94.25"
   ],
-  "cover": ""
+  "cover": "covers/3-liberty-eagles.webp",
+  "reference": true
  },
  "viva-lock-vegas": {
   "name": "Viva Lock Vegas",
@@ -583,7 +584,8 @@ const slotRecords = {
    "96.35",
    "94.32"
   ],
-  "cover": ""
+  "cover": "covers/viva-lock-vegas.webp",
+  "reference": true
  },
  "jiggy-s-pot-o-gold": {
   "name": "Jiggy’s Pot O’ Gold",
@@ -593,7 +595,8 @@ const slotRecords = {
    "96.28",
    "94.26"
   ],
-  "cover": ""
+  "cover": "covers/jiggy-s-pot-o-gold.webp",
+  "reference": true
  },
  "razor-shark-jackpots": {
   "name": "Razor Shark Jackpots",
@@ -603,7 +606,8 @@ const slotRecords = {
    "96.38",
    "94.30"
   ],
-  "cover": ""
+  "cover": "covers/razor-shark-jackpots.webp",
+  "reference": true
  },
  "vegas-vault": {
   "name": "Vegas Vault",
@@ -613,7 +617,8 @@ const slotRecords = {
    "96.36",
    "94.33"
   ],
-  "cover": ""
+  "cover": "covers/vegas-vault.webp",
+  "reference": true
  },
  "diamonds-4-the-win": {
   "name": "Diamonds 4 The Win",
@@ -623,7 +628,8 @@ const slotRecords = {
    "96.38",
    "94.39"
   ],
-  "cover": ""
+  "cover": "covers/diamonds-4-the-win.webp",
+  "reference": true
  },
  "retroverse": {
   "name": "RetroVerse",
@@ -633,7 +639,8 @@ const slotRecords = {
    "96.24",
    "94.37"
   ],
-  "cover": ""
+  "cover": "covers/retroverse.webp",
+  "reference": true
  },
  "big-bamboo-2": {
   "name": "Big Bamboo 2",
@@ -643,7 +650,8 @@ const slotRecords = {
    "96.36",
    "94.47"
   ],
-  "cover": ""
+  "cover": "covers/big-bamboo-2.webp",
+  "reference": true
  },
  "wild-swarm-3-chocolate-eggs": {
   "name": "Wild Swarm 3 Chocolate Eggs",
@@ -653,7 +661,8 @@ const slotRecords = {
    "96.48",
    "94.33"
   ],
-  "cover": ""
+  "cover": "covers/wild-swarm-3-chocolate-eggs.webp",
+  "reference": true
  },
  "red-hot-multipliers": {
   "name": "Red Hot Multipliers",
@@ -663,7 +672,8 @@ const slotRecords = {
    "96.22",
    "94.23"
   ],
-  "cover": ""
+  "cover": "covers/red-hot-multipliers.webp",
+  "reference": true
  },
  "the-great-banker": {
   "name": "The Great Banker",
@@ -673,7 +683,8 @@ const slotRecords = {
    "96.31",
    "94.21"
   ],
-  "cover": ""
+  "cover": "covers/the-great-banker.webp",
+  "reference": true
  },
  "bait-n-bank": {
   "name": "Bait 'n' Bank",
@@ -683,7 +694,8 @@ const slotRecords = {
    "96.37",
    "94.38"
   ],
-  "cover": ""
+  "cover": "covers/bait-n-bank.webp",
+  "reference": true
  },
  "sea-of-spirits": {
   "name": "Sea of Spirits",
@@ -693,7 +705,8 @@ const slotRecords = {
    "96.36",
    "94.28"
   ],
-  "cover": ""
+  "cover": "covers/sea-of-spirits.webp",
+  "reference": true
  },
  "happy-bamboo": {
   "name": "Happy Bamboo",
@@ -703,7 +716,8 @@ const slotRecords = {
    "96.31",
    "94.23"
   ],
-  "cover": ""
+  "cover": "covers/happy-bamboo.webp",
+  "reference": true
  },
  "tricky-treats": {
   "name": "Tricky Treats",
@@ -713,7 +727,8 @@ const slotRecords = {
    "96.32",
    "94.38"
   ],
-  "cover": ""
+  "cover": "covers/tricky-treats.webp",
+  "reference": true
  },
  "tarot-treasures": {
   "name": "Tarot Treasures",
@@ -723,7 +738,8 @@ const slotRecords = {
    "96.39",
    "94.33"
   ],
-  "cover": ""
+  "cover": "covers/tarot-treasures.webp",
+  "reference": true
  },
  "masked-mayhem": {
   "name": "Masked Mayhem",
@@ -733,7 +749,8 @@ const slotRecords = {
    "96.29",
    "94.31"
   ],
-  "cover": ""
+  "cover": "covers/masked-mayhem.webp",
+  "reference": true
  },
  "bamboo-ways": {
   "name": "Bamboo Ways",
@@ -743,7 +760,8 @@ const slotRecords = {
    "96.30",
    "94.42"
   ],
-  "cover": ""
+  "cover": "covers/bamboo-ways.webp",
+  "reference": true
  },
  "fire-pig-push-ways": {
   "name": "Fire Pig Push Ways",
@@ -753,7 +771,8 @@ const slotRecords = {
    "96.27",
    "94.37"
   ],
-  "cover": ""
+  "cover": "covers/fire-pig-push-ways.webp",
+  "reference": true
  },
  "wild-swarm-triple-hive": {
   "name": "Wild Swarm Triple Hive",
@@ -763,7 +782,8 @@ const slotRecords = {
    "96.48",
    "94.33"
   ],
-  "cover": ""
+  "cover": "covers/wild-swarm-triple-hive.webp",
+  "reference": true
  },
  "power-paws": {
   "name": "Power Paws",
@@ -773,7 +793,8 @@ const slotRecords = {
    "96.25",
    "94.32"
   ],
-  "cover": ""
+  "cover": "covers/power-paws.webp",
+  "reference": true
  },
  "iron-phoenix": {
   "name": "Iron Phoenix",
@@ -783,7 +804,8 @@ const slotRecords = {
    "96.24",
    "94.01"
   ],
-  "cover": ""
+  "cover": "covers/iron-phoenix.webp",
+  "reference": true
  },
  "fang-city": {
   "name": "Fang City",
@@ -793,7 +815,8 @@ const slotRecords = {
    "96.33",
    "94.37"
   ],
-  "cover": ""
+  "cover": "covers/fang-city.webp",
+  "reference": true
  },
  "henry-the-ape": {
   "name": "Henry The Ape",
@@ -803,7 +826,8 @@ const slotRecords = {
    "96.44",
    "94.40"
   ],
-  "cover": ""
+  "cover": "covers/henry-the-ape.webp",
+  "reference": true
  },
  "regal-knights": {
   "name": "Regal Knights",
@@ -813,7 +837,8 @@ const slotRecords = {
    "96.22",
    "94.25"
   ],
-  "cover": ""
+  "cover": "covers/regal-knights.webp",
+  "reference": true
  },
  "olympus-unleashed": {
   "name": "Olympus Unleashed",
@@ -823,7 +848,8 @@ const slotRecords = {
    "96.32",
    "94.36"
   ],
-  "cover": ""
+  "cover": "covers/olympus-unleashed.webp",
+  "reference": true
  },
  "3-magic-pots": {
   "name": "3 Magic Pots",
@@ -833,7 +859,8 @@ const slotRecords = {
    "96.23",
    "94.25"
   ],
-  "cover": ""
+  "cover": "covers/3-magic-pots.webp",
+  "reference": true
  },
  "candy-blast": {
   "name": "Candy Blast",
@@ -843,7 +870,8 @@ const slotRecords = {
    "96.34",
    "94.30"
   ],
-  "cover": ""
+  "cover": "covers/candy-blast.webp",
+  "reference": true
  },
  "big-bite-push-ways": {
   "name": "Big Bite Push Ways",
@@ -853,7 +881,8 @@ const slotRecords = {
    "96.27",
    "94.37"
   ],
-  "cover": ""
+  "cover": "covers/big-bite-push-ways.webp",
+  "reference": true
  },
  "power-vault": {
   "name": "Power Vault",
@@ -863,7 +892,8 @@ const slotRecords = {
    "96.41",
    "94.38"
   ],
-  "cover": ""
+  "cover": "covers/power-vault.webp",
+  "reference": true
  },
  "dragon-hopper": {
   "name": "Dragon Hopper",
@@ -873,7 +903,8 @@ const slotRecords = {
    "96.33",
    "94.39"
   ],
-  "cover": ""
+  "cover": "covers/dragon-hopper.webp",
+  "reference": true
  },
  "mystery-of-the-nile": {
   "name": "Mystery of the Nile",
@@ -883,7 +914,8 @@ const slotRecords = {
    "96.35",
    "94.36"
   ],
-  "cover": ""
+  "cover": "covers/mystery-of-the-nile.webp",
+  "reference": true
  },
  "10-flaming-bisons": {
   "name": "10 Flaming Bisons",
@@ -893,7 +925,8 @@ const slotRecords = {
    "96.26",
    "94.47"
   ],
-  "cover": ""
+  "cover": "covers/10-flaming-bisons.webp",
+  "reference": true
  },
  "jaguar-drop": {
   "name": "Jaguar Drop",
@@ -903,7 +936,8 @@ const slotRecords = {
    "96.31",
    "94.39"
   ],
-  "cover": ""
+  "cover": "covers/jaguar-drop.webp",
+  "reference": true
  },
  "cats-of-olympuss": {
   "name": "Cats of Olympuss",
@@ -913,7 +947,8 @@ const slotRecords = {
    "96.31",
    "94.26"
   ],
-  "cover": ""
+  "cover": "covers/cats-of-olympuss.webp",
+  "reference": true
  },
  "big-bam-book": {
   "name": "Big Bam-book",
@@ -923,7 +958,8 @@ const slotRecords = {
    "96.31",
    "94.42"
   ],
-  "cover": ""
+  "cover": "covers/big-bam-book.webp",
+  "reference": true
  },
  "razor-ways": {
   "name": "Razor Ways",
@@ -933,7 +969,8 @@ const slotRecords = {
    "96.36",
    "94.32"
   ],
-  "cover": ""
+  "cover": "covers/razor-ways.webp",
+  "reference": true
  },
  "the-grand-show": {
   "name": "The Grand Show",
@@ -943,7 +980,8 @@ const slotRecords = {
    "96.28",
    "94.35"
   ],
-  "cover": ""
+  "cover": "covers/the-grand-show.webp",
+  "reference": true
  },
  "retro-sweets": {
   "name": "Retro Sweets",
@@ -953,7 +991,8 @@ const slotRecords = {
    "96.49",
    "94.42"
   ],
-  "cover": ""
+  "cover": "covers/retro-sweets.webp",
+  "reference": true
  },
  "dj-cat": {
   "name": "DJ Cat",
@@ -963,7 +1002,8 @@ const slotRecords = {
    "96.32",
    "94.03"
   ],
-  "cover": ""
+  "cover": "covers/dj-cat.webp",
+  "reference": true
  },
  "samurai-s-katana": {
   "name": "Samurai's Katana",
@@ -973,7 +1013,8 @@ const slotRecords = {
    "96.40",
    "94.31"
   ],
-  "cover": ""
+  "cover": "covers/samurai-s-katana.webp",
+  "reference": true
  },
  "shamrock-saints": {
   "name": "Shamrock Saints",
@@ -983,7 +1024,8 @@ const slotRecords = {
    "96.30",
    "94.46"
   ],
-  "cover": ""
+  "cover": "covers/shamrock-saints.webp",
+  "reference": true
  },
  "wild-swarm-2": {
   "name": "Wild Swarm 2",
@@ -993,7 +1035,8 @@ const slotRecords = {
    "96.67",
    "94.67"
   ],
-  "cover": ""
+  "cover": "covers/wild-swarm-2.webp",
+  "reference": true
  },
  "big-bite": {
   "name": "Big Bite",
@@ -1003,7 +1046,8 @@ const slotRecords = {
    "96.33",
    "94.24"
   ],
-  "cover": ""
+  "cover": "covers/big-bite.webp",
+  "reference": true
  },
  "hearts-highway": {
   "name": "Hearts Highway",
@@ -1013,7 +1057,8 @@ const slotRecords = {
    "96.44",
    "94.49"
   ],
-  "cover": ""
+  "cover": "covers/hearts-highway.webp",
+  "reference": true
  },
  "dj-fox": {
   "name": "DJ Fox",
@@ -1023,7 +1068,8 @@ const slotRecords = {
    "96.28",
    "94.31"
   ],
-  "cover": ""
+  "cover": "covers/dj-fox.webp",
+  "reference": true
  },
  "esqueleto-explosivo": {
   "name": "Esqueleto Explosivo",
@@ -1032,7 +1078,8 @@ const slotRecords = {
   "rates": [
    "96.0"
   ],
-  "cover": ""
+  "cover": "covers/esqueleto-explosivo.webp",
+  "reference": true
  },
  "pink-elephants": {
   "name": "Pink Elephants",
@@ -1041,7 +1088,8 @@ const slotRecords = {
   "rates": [
    "96.1"
   ],
-  "cover": ""
+  "cover": "covers/pink-elephants.webp",
+  "reference": true
  },
  "esqueleto-explosivo-2-reborn": {
   "name": "Esqueleto Explosivo 2 – Reborn",
@@ -1050,7 +1098,8 @@ const slotRecords = {
   "rates": [
    "96.13"
   ],
-  "cover": ""
+  "cover": "covers/esqueleto-explosivo-2-reborn.webp",
+  "reference": true
  },
  "pink-elephants-2-reborn": {
   "name": "Pink Elephants 2 – Reborn",
@@ -1059,7 +1108,8 @@ const slotRecords = {
   "rates": [
    "96.13"
   ],
-  "cover": ""
+  "cover": "covers/pink-elephants-2-reborn.webp",
+  "reference": true
  }
 };
 let picks = [...document.querySelectorAll('.choice select')];
@@ -1099,7 +1149,7 @@ function showPair() {
     else image.removeAttribute('src');
     panel.querySelector('small').textContent = g.studio;
     panel.querySelector('h2').textContent = g.name;
-    panel.querySelector('a').href = g.cover ? values[i]+'.html' : 'all-games.html#'+values[i];
+    panel.querySelector('a').href = !g.reference ? values[i]+'.html' : 'all-games.html#'+values[i];
     const fields = panel.querySelectorAll('dd');
     fields[0].textContent = g.rates.join('% · ')+'%';
     fields[1].textContent = g.vol;
