@@ -83,6 +83,8 @@
     if(link && !link.hasAttribute('aria-disabled') && link.protocol==='https:'){
       send('affiliate_click',{partner_domain:link.hostname,placement:game?'game':'home',game_id:game||'none'});
     }
+    if(game && e.target.closest('a[aria-describedby="studioHint"]'))
+      send('studio_page_open',{game_id:game});
     const button=e.target.closest('button');
     if(!button)return;
     if(game && (button.id==='loadGame'||button.id==='start'))
