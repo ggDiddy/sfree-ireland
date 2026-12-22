@@ -1,0 +1,15 @@
+.copy.info34{max-width:860px;margin:26px auto 62px;overflow-wrap:anywhere;line-height:1.6}
+.info34 .hero34,.record34{background:#ffe58b;border:var(--line);border-radius:20px;box-shadow:0 4px var(--ink);padding:clamp(17px,3vw,34px)}
+.info34 .hero34 h1{font-size:clamp(32px,5.1vw,62px);line-height:1.04;margin:12px 0}
+.info34 small{font:bold 12px Arial;letter-spacing:.07em}
+.info34 p:last-child{margin-bottom:0}
+.info34 h2{line-height:1.12}
+.info34 h3{margin:5px 0;font-size:22px;line-height:1.2}
+.info34 [id]{scroll-margin-top:94px}
+.nav34{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0}
+.nav34 a,.send34{display:inline-block;padding:9px 15px;border:var(--line);border-radius:28px;background:white;text-decoration:none;font:bold 15px/1.45 Arial}
+.send34,.nav34 a:hover,.nav34 a:focus-visible{background:var(--green)}
+.record34{background:#c7f5e8;margin:24px 0}
+.entry34{border-top:var(--line);padding:18px 0}
+.info34 ol{padding-left:23px}.info34 li{margin-bottom:14px}
+@media(max-width:540px){.info34 .hero34 h1{font-size:clamp(26px,8vw,38px)}.copy.info34{font-size:16px}.nav34 a{font-size:14px;padding:10px 12px}}
