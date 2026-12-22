@@ -1,0 +1,64 @@
+.hero.top36{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;padding:clamp(22px,2.4vw,36px) 4%;margin-top:22px}
+.top36 h1{font-size:clamp(50px,5.45vw,74px);margin:12px 0}
+.top36 p{margin:12px 0 20px;max-width:470px;font-size:18px;line-height:1.4}
+.hero.top36 img{width:100%;margin:auto;max-height:314px}
+.jump36{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;font-weight:700}
+.jump36 .btn{padding:13px 20px}
+.paths36{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:25px 0 34px}
+.paths36 a{border:var(--line);border-radius:15px;box-shadow:0 4px var(--ink);padding:15px 16px;font-weight:900;letter-spacing:-.04em;font-size:clamp(17px,1.4vw,21px);line-height:1.15;text-decoration:none;position:relative}
+.paths36 a:last-child{background:#d7ceff}
+.paths36 a:after{content:'→';position:absolute;right:12px;bottom:12px;font-size:17px}
+.paths36 span{display:block;font:normal 14px Arial;letter-spacing:0;margin:6px 12px 0 0}
+.paths36 a:hover{transform:translateY(-2px)}
+#games .heading{margin:0 0 7px;flex-direction:row;align-items:center;justify-content:space-between}
+#games .heading h2{font-size:clamp(26px,3vw,38px)}
+#games .studios{margin-top:14px}
+#games .bar27{grid-template-columns:minmax(0,1fr) 180px 165px auto}
+#games .studio36{display:none}
+#games .chips27 button{min-height:40px}
+#games,#originals,.results27{scroll-margin-top:84px}
+.paper36{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:24px;padding:clamp(18px,3vw,36px);background:#e5ddff;border:var(--line);border-radius:22px;box-shadow:0 4px var(--ink);margin:44px 0}
+.paper36 h2{margin:12px 0;font-size:clamp(25px,3vw,36px);line-height:1.08}
+.paper36 p{line-height:1.5;margin:10px 0}
+.paper36 a{display:inline-block;margin:8px 14px 0 0;font-weight:bold}
+.fig36{background:var(--ink);color:white;border-radius:16px;padding:22px}
+.fig36 span{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fig36 i{display:block;height:16px;background:linear-gradient(to right,#ffb1c2 15.15%,#46475b 15.15%);border-radius:5px;margin:9px 0 20px}
+.fig36 i:last-child{margin-bottom:0;background:linear-gradient(to right,#63e7bf 95.96%,#46475b 95.96%)}
+@media(max-width:950px){
+#games .chips27{display:none}
+#games .studio36{display:block;margin:10px 0 0}
+#games #studio36{width:100%;background:white;font:bold 16px Arial;color:var(--ink);height:44px;border:var(--line);border-radius:12px;padding:0 8px}
+#games .bar27{grid-template-columns:1fr 1fr auto}
+#games .find27{grid-column:1/-1}
+.paths36{gap:10px}
+.paths36 a{padding:13px 10px}
+.paths36 span{font-size:13px}
+.paths36 a:after{display:none}
+}
+@media(max-width:760px){
+.hero.top36{position:relative;display:block;padding:18px;text-align:left;margin-top:12px;border-radius:20px}
+.hero.top36 img{position:absolute;width:31%;right:2%;top:16px;height:110px;object-fit:contain}
+.top36 .tag,.paper36 .tag{justify-content:flex-start;font-size:10px;letter-spacing:.8px}
+.hero.top36 h1{font-size:clamp(32px,9vw,45px);margin:10px 0}
+.top36 p{font-size:16px;margin:10px 0 15px;max-width:540px}
+.jump36{gap:14px;font-size:15px}
+.jump36 .btn{padding:12px 14px;font-size:15px}
+.paths36{grid-template-columns:1fr 1fr;gap:13px 10px;margin:20px 0 26px}
+.paths36 a{padding:12px;font-size:16px;border-radius:12px}
+.paths36 span{display:none}
+.paths36 a:after{display:block;bottom:11px;font-size:14px;right:9px}
+#games .heading a{font-size:14px}
+#games .heading{gap:6px}
+#games .intro27{font-size:14px}
+#games .bar27{grid-template-columns:1fr 1fr}
+#games .studios{display:grid;grid-template-columns:1fr auto;gap:9px}
+#games .bar27{display:contents}
+#games .bar27 label:not(.find27){min-width:0}
+#games .bar27 select,#games #studio36,#games #open27{font-size:14px;height:44px;width:100%;padding:0 6px}
+#games .studio36{margin:0;grid-row:3;grid-column:1;min-width:0}
+#games #open27{grid-column:2;grid-row:3}
+#games #extra27,#games .active27{grid-column:1/-1}
+.paper36{grid-template-columns:1fr}
+}
+@media(max-width:380px){.paths36 a:after{display:none}.paths36 a{font-size:15px;padding:12px 8px}.jump36,.jump36 .btn{font-size:14px}.jump36 .btn{padding:11px 9px}.jump36{gap:10px}#games .studios{grid-template-columns:repeat(2,minmax(0,1fr))}#games .bar27 select,#games #studio36{font-size:13px;padding:0 2px}}
