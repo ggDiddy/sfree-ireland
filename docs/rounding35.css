@@ -1,0 +1,28 @@
+.lab35{font-size:18px;line-height:1.55;margin-bottom:64px}
+.lab35 header,.box35,.cite35{border:var(--line);border-radius:22px;box-shadow:0 4px var(--ink);padding:clamp(16px,3vw,34px)}
+.lab35 header{background:#ffe486;display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:center}
+.lab35 header small{font-weight:bold;font-size:13px;letter-spacing:.08em}
+.lab35 h1{font-size:clamp(36px,4.6vw,63px)}
+.lab35 h2{font-size:clamp(26px,3.3vw,38px);line-height:1.08;margin:0}
+.lab35 header p{margin:0}
+.plot35{background:var(--ink);color:white;padding:clamp(16px,2.4vw,28px);border-radius:16px}
+.plot35 b{font-size:21px}
+.plot35>div:not(.bar35){display:flex;justify-content:space-between;margin:20px 0 7px;font-size:16px;flex-wrap:wrap;gap:4px}
+.bar35{border-radius:7px;background:#46475b;height:22px;overflow:hidden}
+.bar35 i{display:block;height:100%;background:#ffb1c2}
+.bar35:last-child i{background:#63e7bf}
+.lab35>p,.lab35 #methods,.box35{max-width:890px;margin:36px auto}
+.box35{background:white}
+#controls35:not([hidden]){display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+#controls35 label{flex:1 1 165px;font-size:15px;font-weight:bold}
+#controls35 select{display:block;width:100%;font:16px Arial;color:var(--ink);border:var(--line);border-radius:12px;padding:12px;background:#fff;margin-top:5px}
+#controls35 button,.dl35{background:var(--green);padding:13px 20px}
+#count35{background:#c9f5e5;padding:12px;border-radius:10px;font-weight:bold}
+.list35{max-height:360px;overflow:auto}
+.result35:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid #ccc;padding:12px 6px;font-size:16px}
+.result35 small{display:block;margin-top:3px}
+.result35 b{font-variant-numeric:tabular-nums;text-align:right}
+.lab35 .note35{font-size:15px;margin-bottom:0}
+.cite35{background:#fff0bd;margin-top:32px}
+.dl35{display:inline-block;border:var(--line);border-radius:26px;font:bold 16px Arial;margin:5px 12px 10px 0;text-decoration:none}
+@media(max-width:800px){.lab35 header{grid-template-columns:1fr}.lab35{font-size:16px}.result35:not([hidden]){flex-wrap:wrap;gap:5px}.lab35 h1{font-size:36px}}
