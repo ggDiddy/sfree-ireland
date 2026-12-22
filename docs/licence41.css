@@ -1,0 +1,35 @@
+.lc41{--ink:#191a2b;--mint:#83e5c7;color:var(--ink);line-height:1.55;margin:26px auto 70px;overflow-wrap:anywhere}
+.lc41 [hidden]{display:none!important}
+.lc41 a{font-weight:bold;text-underline-offset:3px}
+.lc41 p{max-width:79ch;margin:12px 0 18px}
+.intro41,#results41 li,.lc41 button,.lc41 input,.lc41 select{border:2px solid var(--ink);border-radius:16px;background:white;color:var(--ink)}
+.intro41{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center;padding:clamp(18px,3vw,40px);background:var(--mint);box-shadow:0 5px var(--ink)}
+.intro41>div>b{font-size:13px;letter-spacing:.08em}
+.lc41 h1,.lc41 h2,.lc41 h3{line-height:1.06;letter-spacing:-.04em}
+.lc41 h1{font-size:clamp(35px,4vw,60px);margin:14px 0}
+.intro41 aside{background:var(--ink);color:white;padding:22px;border-radius:14px}
+.intro41 dl{margin:12px 0}
+.intro41 dl div{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff44;gap:10px;padding:4px 0}
+.intro41 dd{font-weight:900;color:#ffdc81;font-size:24px;margin:0}
+.lc41 h2{margin:42px 0 14px;font-size:clamp(27px,3vw,38px)}
+#lookup{scroll-margin-top:82px}
+#form41{display:grid;grid-template-columns:1.45fr 1fr auto;align-items:end;gap:16px}
+#form41 label{min-width:0;font-weight:bold;font-size:14px}
+.lc41 input,.lc41 select,.lc41 button{padding:9px 12px;min-height:46px;font:inherit;border-radius:10px}
+.lc41 input,.lc41 select{display:block;width:100%;margin-top:5px;font-weight:400;font-size:16px}
+.lc41 button{background:#ffdf89;box-shadow:1px 3px var(--ink);font-weight:bold;cursor:pointer}
+#examples41{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0;font-size:14px}
+#examples41 button{background:white;border-radius:30px;min-height:38px;padding:6px 12px;box-shadow:none}
+.lc41 button:hover,#examples41 button:hover{background:var(--mint)}
+#status41{background:#fff0c8;padding:12px 16px;max-width:none;border-left:5px solid var(--ink);font-weight:bold}
+#results41{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+#results41 li{padding:18px;box-shadow:0 3px var(--ink)}
+#results41 span{font-size:13px;font-weight:bold;background:#ffe097;padding:4px 8px;display:inline-block;border-radius:6px}
+#results41 [data-type="Remote Betting Intermediary"] span{background:#ffd1dd}
+#results41 h3{font-size:23px;margin:15px 0 6px}
+#results41 p{margin:0 0 14px}
+#results41 b{font: bold 15px monospace}
+#results41 small{display:block;margin-top:6px}
+#more41{display:block;margin:24px auto}
+.notes41{max-width:78ch}.notes41 li{margin-bottom:10px}
+@media(max-width:940px){.intro41,#form41{grid-template-columns:1fr}.intro41 aside{padding:16px}}
