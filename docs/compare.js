@@ -9,7 +9,7 @@ const slotRecords = {
    "92.30",
    "86.29"
   ],
-  "cover": "covers/3-cursed-chests-hold-win.jpg"
+  "cover": "cover-3-cursed-chests-hold-win.webp"
  },
  "arizona-james-and-the-lost-relics": {
   "name": "Arizona James and The Lost Relics",
@@ -21,7 +21,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/arizona-james-and-the-lost-relics.jpg"
+  "cover": "cover-arizona-james-and-the-lost-relics.webp"
  },
  "big-bass-cluster-catch": {
   "name": "Big Bass Cluster Catch",
@@ -32,7 +32,7 @@ const slotRecords = {
    "95.53",
    "94.52"
   ],
-  "cover": "covers/big-bass-cluster-catch.png"
+  "cover": "cover-big-bass-cluster-catch.webp"
  },
  "buried-by-night": {
   "name": "Buried by Night",
@@ -44,7 +44,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/buried-by-night.jpg"
+  "cover": "cover-buried-by-night.webp"
  },
  "coffee-dealer": {
   "name": "Coffee Dealer",
@@ -56,7 +56,7 @@ const slotRecords = {
    "92.25",
    "86.33"
   ],
-  "cover": "covers/coffee-dealer.jpg"
+  "cover": "cover-coffee-dealer.webp"
  },
  "croco-clover": {
   "name": "Croco Clover",
@@ -68,7 +68,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/croco-clover.jpg"
+  "cover": "cover-croco-clover.webp"
  },
  "death-becomes-you": {
   "name": "Death Becomes You",
@@ -92,7 +92,7 @@ const slotRecords = {
    "92.24",
    "86.21"
   ],
-  "cover": "covers/demonic-dolls.jpg"
+  "cover": "cover-demonic-dolls.webp"
  },
  "donny-dough-og": {
   "name": "Donny Dough OG",
@@ -103,7 +103,7 @@ const slotRecords = {
    "94",
    "92"
   ],
-  "cover": "covers/donny-dough-og.jpg"
+  "cover": "cover-donny-dough-og.webp"
  },
  "double-mummy-s-jewels-1000": {
   "name": "Double Mummy’s Jewels 1000",
@@ -115,7 +115,7 @@ const slotRecords = {
    "94.51",
    "92"
   ],
-  "cover": "covers/double-mummy-s-jewels-1000.png"
+  "cover": "cover-double-mummy-s-jewels-1000.webp"
  },
  "dr-zappo": {
   "name": "Dr Zappo",
@@ -127,7 +127,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/dr-zappo.jpg"
+  "cover": "cover-dr-zappo.webp"
  },
  "eclipse-princess": {
   "name": "Eclipse Princess",
@@ -139,7 +139,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/eclipse-princess.jpg"
+  "cover": "cover-eclipse-princess.webp"
  },
  "epic-sixsixsix": {
   "name": "Epic SixSixSix",
@@ -149,7 +149,7 @@ const slotRecords = {
    "96",
    "92"
   ],
-  "cover": "covers/epic-sixsixsix.jpg"
+  "cover": "cover-epic-sixsixsix.webp"
  },
  "epic-ze-zeus": {
   "name": "Epic Ze Zeus",
@@ -170,7 +170,7 @@ const slotRecords = {
    "96.10",
    "94"
   ],
-  "cover": "covers/fender-bender-clusterbreaker.png"
+  "cover": "cover-fender-bender-clusterbreaker.webp"
  },
  "fist-of-destruction-megamultiplier": {
   "name": "Fist of Destruction Megamultiplier",
@@ -182,7 +182,7 @@ const slotRecords = {
    "92.28",
    "86.28"
   ],
-  "cover": "covers/fist-of-destruction-megamultiplier.jpg"
+  "cover": "cover-fist-of-destruction-megamultiplier.webp"
  },
  "genie-triple-wish": {
   "name": "Genie Triple Wish!",
@@ -191,7 +191,7 @@ const slotRecords = {
   "rates": [
    "96.51"
   ],
-  "cover": "covers/genie-triple-wish.png"
+  "cover": "cover-genie-triple-wish.webp"
  },
  "ghost-vision": {
   "name": "Ghost Vision",
@@ -203,7 +203,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/ghost-vision.jpg"
+  "cover": "cover-ghost-vision.webp"
  },
  "great-game-rockies": {
   "name": "Great Game Rockies",
@@ -236,7 +236,7 @@ const slotRecords = {
   "rates": [
    "96.50"
   ],
-  "cover": "covers/great-great-ghosts.png"
+  "cover": "cover-great-great-ghosts.webp"
  },
  "grug-make-fire": {
   "name": "Grug Make Fire",
@@ -258,7 +258,7 @@ const slotRecords = {
    "96",
    "94"
   ],
-  "cover": "covers/hacked-hand-of-anubis.jpg"
+  "cover": "cover-hacked-hand-of-anubis.webp"
  },
  "hellmageddon": {
   "name": "Hellmageddon",
@@ -270,7 +270,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/hellmageddon.jpg"
+  "cover": "cover-hellmageddon.webp"
  },
  "le-bandit-hold-win": {
   "name": "Le Bandit Hold & Win",
@@ -293,7 +293,7 @@ const slotRecords = {
    "94.23",
    "92.17"
   ],
-  "cover": "covers/le-clubber.jpg"
+  "cover": "cover-le-clubber.webp"
  },
  "le-football-fan": {
   "name": "Le Football Fan",
@@ -316,7 +316,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/le-gift-grabber.jpg"
+  "cover": "cover-le-gift-grabber.webp"
  },
  "le-hooligan": {
   "name": "Le Hooligan",
@@ -352,7 +352,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/le-santa-hold-win.jpg"
+  "cover": "cover-le-santa-hold-win.webp"
  },
  "le-sortudo": {
   "name": "Le Sortudo",
@@ -377,7 +377,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/le-vampire.jpg"
+  "cover": "cover-le-vampire.webp"
  },
  "lead-for-lunch": {
   "name": "Lead for Lunch",
@@ -408,7 +408,7 @@ const slotRecords = {
   "rates": [
    "96.52"
   ],
-  "cover": "covers/man-vs-ape.png"
+  "cover": "cover-man-vs-ape.webp"
  },
  "marlin-masters-og": {
   "name": "Marlin Masters OG",
@@ -466,7 +466,7 @@ const slotRecords = {
    "92",
    "86"
   ],
-  "cover": "covers/red-hot-chili-clovers.jpg"
+  "cover": "cover-red-hot-chili-clovers.webp"
  },
  "red-rascal": {
   "name": "Red Rascal",
@@ -503,7 +503,7 @@ const slotRecords = {
    "94.47",
    "92"
   ],
-  "cover": "covers/starlight-princess-pop.png"
+  "cover": "cover-starlight-princess-pop.webp"
  },
  "supreme-zeus": {
   "name": "Supreme Zeus",
@@ -527,7 +527,7 @@ const slotRecords = {
    "94.54",
    "92"
   ],
-  "cover": "covers/sweet-bonanza-xmas-2500.png"
+  "cover": "cover-sweet-bonanza-xmas-2500.webp"
  },
  "the-jade-path-hold-win": {
   "name": "The Jade Path Hold & Win",
@@ -539,7 +539,7 @@ const slotRecords = {
    "92.28",
    "86.28"
   ],
-  "cover": "covers/the-jade-path-hold-win.jpg"
+  "cover": "cover-the-jade-path-hold-win.webp"
  },
  "wicked-grin": {
   "name": "Wicked Grin",
@@ -551,7 +551,7 @@ const slotRecords = {
    "92.28",
    "86.28"
   ],
-  "cover": "covers/wicked-grin.jpg"
+  "cover": "cover-wicked-grin.webp"
  },
  "xmas-guardians-megaways": {
   "name": "Xmas Guardians Megaways",
@@ -563,7 +563,7 @@ const slotRecords = {
    "94.47",
    "92"
   ],
-  "cover": "covers/xmas-guardians-megaways.png"
+  "cover": "cover-xmas-guardians-megaways.webp"
  },
  "3-liberty-eagles": {
   "name": "3 Liberty Eagles",

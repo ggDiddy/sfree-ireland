@@ -2,147 +2,147 @@
 const titles = {"10-flaming-bisons": ["10 Flaming Bisons", "covers/10-flaming-bisons.webp", "Push Gaming", "10-flaming-bisons.html"], "3-liberty-eagles": ["3 Liberty Eagles", "covers/3-liberty-eagles.webp", "Push Gaming", "3-liberty-eagles.html"], "3-magic-pots": ["3 Magic Pots", "covers/3-magic-pots.webp", "Push Gaming", "3-magic-pots.html"], "bait-n-bank": ["Bait 'n' Bank", "covers/bait-n-bank.webp", "Push Gaming", "bait-n-bank.html"], "bamboo-ways": ["Bamboo Ways", "covers/bamboo-ways.webp", "Push Gaming", "bamboo-ways.html"], "big-bam-book": ["Big Bam-book", "covers/big-bam-book.webp", "Push Gaming", "big-bam-book.html"], "big-bamboo-2": ["Big Bamboo 2", "covers/big-bamboo-2.webp", "Push Gaming", "big-bamboo-2.html"], "big-bite": ["Big Bite", "covers/big-bite.webp", "Push Gaming", "big-bite.html"], "big-bite-push-ways": ["Big Bite Push Ways", "covers/big-bite-push-ways.webp", "Push Gaming", "big-bite-push-ways.html"], "candy-blast": ["Candy Blast", "covers/candy-blast.webp", "Push Gaming", "candy-blast.html"], "cats-of-olympuss": ["Cats of Olympuss", "covers/cats-of-olympuss.webp", "Push Gaming", "cats-of-olympuss.html"], "diamonds-4-the-win": ["Diamonds 4 The Win", "covers/diamonds-4-the-win.webp", "Push Gaming", "diamonds-4-the-win.html"], "dj-cat": ["DJ Cat", "covers/dj-cat.webp", "Push Gaming", "dj-cat.html"], "dj-fox": ["DJ Fox", "covers/dj-fox.webp", "Push Gaming", "dj-fox.html"], "dragon-hopper": ["Dragon Hopper", "covers/dragon-hopper.webp", "Push Gaming", "dragon-hopper.html"], "esqueleto-explosivo": ["Esqueleto Explosivo", "covers/esqueleto-explosivo.webp", "Thunderkick", "esqueleto-explosivo.html"], "esqueleto-explosivo-2-reborn": ["Esqueleto Explosivo 2 – Reborn", "covers/esqueleto-explosivo-2-reborn.webp", "Thunderkick", "esqueleto-explosivo-2-reborn.html"], "fang-city": ["Fang City", "covers/fang-city.webp", "Push Gaming", "fang-city.html"], "fire-pig-push-ways": ["Fire Pig Push Ways", "covers/fire-pig-push-ways.webp", "Push Gaming", "fire-pig-push-ways.html"], "happy-bamboo": ["Happy Bamboo", "covers/happy-bamboo.webp", "Push Gaming", "happy-bamboo.html"], "hearts-highway": ["Hearts Highway", "covers/hearts-highway.webp", "Push Gaming", "hearts-highway.html"], "henry-the-ape": ["Henry The Ape", "covers/henry-the-ape.webp", "Push Gaming", "henry-the-ape.html"], "iron-phoenix": ["Iron Phoenix", "covers/iron-phoenix.webp", "Push Gaming", "iron-phoenix.html"], "jaguar-drop": ["Jaguar Drop", "covers/jaguar-drop.webp", "Push Gaming", "jaguar-drop.html"], "jiggy-s-pot-o-gold": ["Jiggy’s Pot O’ Gold", "covers/jiggy-s-pot-o-gold.webp", "Push Gaming", "jiggy-s-pot-o-gold.html"], "masked-mayhem": ["Masked Mayhem", "covers/masked-mayhem.webp", "Push Gaming", "masked-mayhem.html"], "mystery-of-the-nile": ["Mystery of the Nile", "covers/mystery-of-the-nile.webp", "Push Gaming", "mystery-of-the-nile.html"], "olympus-unleashed": ["Olympus Unleashed", "covers/olympus-unleashed.webp", "Push Gaming", "olympus-unleashed.html"], "pink-elephants": ["Pink Elephants", "covers/pink-elephants.webp", "Thunderkick", "pink-elephants.html"], "pink-elephants-2-reborn": ["Pink Elephants 2 – Reborn", "covers/pink-elephants-2-reborn.webp", "Thunderkick", "pink-elephants-2-reborn.html"], "power-paws": ["Power Paws", "covers/power-paws.webp", "Push Gaming", "power-paws.html"], "power-vault": ["Power Vault", "covers/power-vault.webp", "Push Gaming", "power-vault.html"], "razor-shark-jackpots": ["Razor Shark Jackpots", "covers/razor-shark-jackpots.webp", "Push Gaming", "razor-shark-jackpots.html"], "razor-ways": ["Razor Ways", "covers/razor-ways.webp", "Push Gaming", "razor-ways.html"], "red-hot-multipliers": ["Red Hot Multipliers", "covers/red-hot-multipliers.webp", "Push Gaming", "red-hot-multipliers.html"], "regal-knights": ["Regal Knights", "covers/regal-knights.webp", "Push Gaming", "regal-knights.html"], "retro-sweets": ["Retro Sweets", "covers/retro-sweets.webp", "Push Gaming", "retro-sweets.html"], "retroverse": ["RetroVerse", "covers/retroverse.webp", "Push Gaming", "retroverse.html"], "samurai-s-katana": ["Samurai's Katana", "covers/samurai-s-katana.webp", "Push Gaming", "samurai-s-katana.html"], "sea-of-spirits": ["Sea of Spirits", "covers/sea-of-spirits.webp", "Push Gaming", "sea-of-spirits.html"], "shamrock-saints": ["Shamrock Saints", "covers/shamrock-saints.webp", "Push Gaming", "shamrock-saints.html"], "tarot-treasures": ["Tarot Treasures", "covers/tarot-treasures.webp", "Push Gaming", "tarot-treasures.html"], "the-grand-show": ["The Grand Show", "covers/the-grand-show.webp", "Push Gaming", "the-grand-show.html"], "the-great-banker": ["The Great Banker", "covers/the-great-banker.webp", "Push Gaming", "the-great-banker.html"], "tricky-treats": ["Tricky Treats", "covers/tricky-treats.webp", "Push Gaming", "tricky-treats.html"], "vegas-vault": ["Vegas Vault", "covers/vegas-vault.webp", "Push Gaming", "vegas-vault.html"], "viva-lock-vegas": ["Viva Lock Vegas", "covers/viva-lock-vegas.webp", "Push Gaming", "viva-lock-vegas.html"], "wild-swarm-2": ["Wild Swarm 2", "covers/wild-swarm-2.webp", "Push Gaming", "wild-swarm-2.html"], "wild-swarm-3-chocolate-eggs": ["Wild Swarm 3 Chocolate Eggs", "covers/wild-swarm-3-chocolate-eggs.webp", "Push Gaming", "wild-swarm-3-chocolate-eggs.html"], "wild-swarm-triple-hive": ["Wild Swarm Triple Hive", "covers/wild-swarm-triple-hive.webp", "Push Gaming", "wild-swarm-triple-hive.html"],
  "man-vs-ape": [
   "Man vs Ape",
-  "covers/man-vs-ape.png",
+  "cover-man-vs-ape.webp",
   "Pragmatic Play"
  ],
  "donny-dough-og": [
   "Donny Dough OG",
-  "covers/donny-dough-og.jpg",
+  "cover-donny-dough-og.webp",
   "Hacksaw Gaming"
  ],
  "eclipse-princess": [
   "Eclipse Princess",
-  "covers/eclipse-princess.jpg",
+  "cover-eclipse-princess.webp",
   "Hacksaw Gaming"
  ],
  "fender-bender-clusterbreaker": [
   "Fender & Bender ClusterBreaker",
-  "covers/fender-bender-clusterbreaker.png",
+  "cover-fender-bender-clusterbreaker.webp",
   "Relax Gaming"
  ],
  "great-great-ghosts": [
   "Great Great Ghosts",
-  "covers/great-great-ghosts.png",
+  "cover-great-great-ghosts.webp",
   "Pragmatic Play"
  ],
  "hacked-hand-of-anubis": [
   "HACKED Hand of Anubis",
-  "covers/hacked-hand-of-anubis.jpg",
+  "cover-hacked-hand-of-anubis.webp",
   "Hacksaw Gaming"
  ],
  "genie-triple-wish": [
   "Genie Triple Wish!",
-  "covers/genie-triple-wish.png",
+  "cover-genie-triple-wish.webp",
   "Pragmatic Play"
  ],
  "red-hot-chili-clovers": [
   "Red Hot Chili Clovers",
-  "covers/red-hot-chili-clovers.jpg",
+  "cover-red-hot-chili-clovers.webp",
   "Hacksaw Gaming"
  ],
  "le-santa-hold-win": [
   "Le Santa Hold & Win",
-  "covers/le-santa-hold-win.jpg",
+  "cover-le-santa-hold-win.webp",
   "Hacksaw Gaming"
  ],
  "big-bass-cluster-catch": [
   "Big Bass Cluster Catch",
-  "covers/big-bass-cluster-catch.png",
+  "cover-big-bass-cluster-catch.webp",
   "Pragmatic Play"
  ],
  "hellmageddon": [
   "Hellmageddon",
-  "covers/hellmageddon.jpg",
+  "cover-hellmageddon.webp",
   "Hacksaw Gaming"
  ],
  "sweet-bonanza-xmas-2500": [
   "Sweet Bonanza Xmas 2500",
-  "covers/sweet-bonanza-xmas-2500.png",
+  "cover-sweet-bonanza-xmas-2500.webp",
   "Pragmatic Play"
  ],
  "skybound-bail2win": [
   "Skybound Bail2Win",
-  "covers/skybound-bail2win.jpg",
+  "cover-skybound-bail2win.webp",
   "Hacksaw Gaming"
  ],
  "starlight-princess-pop": [
   "Starlight Princess POP",
-  "covers/starlight-princess-pop.png",
+  "cover-starlight-princess-pop.webp",
   "Pragmatic Play"
  ],
  "le-gift-grabber": [
   "Le Gift Grabber",
-  "covers/le-gift-grabber.jpg",
+  "cover-le-gift-grabber.webp",
   "Hacksaw Gaming"
  ],
  "xmas-guardians-megaways": [
   "Xmas Guardians Megaways",
-  "covers/xmas-guardians-megaways.png",
+  "cover-xmas-guardians-megaways.webp",
   "Pragmatic Play"
  ],
  "croco-clover": [
   "Croco Clover",
-  "covers/croco-clover.jpg",
+  "cover-croco-clover.webp",
   "Hacksaw Gaming"
  ],
  "ghost-vision": [
   "Ghost Vision",
-  "covers/ghost-vision.jpg",
+  "cover-ghost-vision.webp",
   "Hacksaw Gaming"
  ],
  "double-mummy-s-jewels-1000": [
   "Double Mummy’s Jewels 1000",
-  "covers/double-mummy-s-jewels-1000.png",
+  "cover-double-mummy-s-jewels-1000.webp",
   "Pragmatic Play"
  ],
  "buried-by-night": [
   "Buried by Night",
-  "covers/buried-by-night.jpg",
+  "cover-buried-by-night.webp",
   "Hacksaw Gaming"
  ],
  "le-clubber": [
   "Le Clubber",
-  "covers/le-clubber.jpg",
+  "cover-le-clubber.webp",
   "Hacksaw Gaming"
  ],
  "epic-sixsixsix": [
   "Epic SixSixSix",
-  "covers/epic-sixsixsix.jpg",
+  "cover-epic-sixsixsix.webp",
   "Hacksaw Gaming"
  ],
  "coffee-dealer": [
   "Coffee Dealer",
-  "covers/coffee-dealer.jpg",
+  "cover-coffee-dealer.webp",
   "Hacksaw Gaming"
  ],
  "the-jade-path-hold-win": [
   "The Jade Path Hold & Win",
-  "covers/the-jade-path-hold-win.jpg",
+  "cover-the-jade-path-hold-win.webp",
   "Hacksaw Gaming"
  ],
  "wicked-grin": [
   "Wicked Grin",
-  "covers/wicked-grin.jpg",
+  "cover-wicked-grin.webp",
   "Hacksaw Gaming"
  ],
  "demonic-dolls": [
   "Demonic Dolls",
-  "covers/demonic-dolls.jpg",
+  "cover-demonic-dolls.webp",
   "Hacksaw Gaming"
  ],
  "le-vampire": [
   "Le Vampire",
-  "covers/le-vampire.jpg",
+  "cover-le-vampire.webp",
   "Hacksaw Gaming"
  ],
  "dr-zappo": [
   "Dr Zappo",
-  "covers/dr-zappo.jpg",
+  "cover-dr-zappo.webp",
   "Hacksaw Gaming"
  ],
  "fist-of-destruction-megamultiplier": [
   "Fist of Destruction Megamultiplier",
-  "covers/fist-of-destruction-megamultiplier.jpg",
+  "cover-fist-of-destruction-megamultiplier.webp",
   "Hacksaw Gaming"
  ],
  "le-bandit-hold-win": [
@@ -162,7 +162,7 @@ const titles = {"10-flaming-bisons": ["10 Flaming Bisons", "covers/10-flaming-bi
  ],
  "arizona-james-and-the-lost-relics": [
   "Arizona James and The Lost Relics",
-  "covers/arizona-james-and-the-lost-relics.jpg",
+  "cover-arizona-james-and-the-lost-relics.webp",
   "Hacksaw Gaming"
  ],
  "epic-ze-zeus": [
@@ -232,7 +232,7 @@ const titles = {"10-flaming-bisons": ["10 Flaming Bisons", "covers/10-flaming-bi
  ],
  "3-cursed-chests-hold-win": [
   "3 Cursed Chests: Hold & Win",
-  "covers/3-cursed-chests-hold-win.jpg",
+  "cover-3-cursed-chests-hold-win.webp",
   "Hacksaw Gaming"
  ],
  "red-rascal": [

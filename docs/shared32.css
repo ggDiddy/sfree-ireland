@@ -541,3 +541,11 @@ body:has(#sfConsent:not([hidden]),dialog[open],:fullscreen,input:focus,textarea:
 .gp39 h2{line-height:1.15}
 @media(max-width:640px){.gp39 .facts39{grid-template-columns:1fr;gap:9px}.gp39 .facts39 div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px}.gp39 dd{font-size:17px;text-align:right;margin:0}.gp39 dt{font-size:13px}.gp39 .jump39 a{font-size:14px;padding:10px 12px}}
 #toTop39.lift39{translate:0 -62px}
+
+@media(max-width:480px){
+ #sfConsent{padding:12px;max-height:70dvh;bottom:max(10px,env(safe-area-inset-bottom))}
+ #sfConsent h2{font-size:18px}#sfConsent p{font-size:14px;line-height:1.35;margin:6px 0 10px}
+ #sfConsent button{min-height:44px}
+ input[type=search],.studios select,#finder select,#finder input{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} .card:hover{transform:none}}
