@@ -49,6 +49,12 @@
     }
     const copy = make('div','ad-copy37');
     copy.append(make('h2','',p.name),make('p','',p.description));
+    if (Array.isArray(p.facts) && p.facts.length) {
+      const facts=make('div','ad-facts39');
+      for(const fact of p.facts)if(typeof fact==='string' && fact.trim())facts.append(make('span','',fact));
+      copy.append(facts);
+    }
+    if (p.regionNote) copy.append(make('p','region39',p.regionNote));
     const links = make('div','ad-links37');
     const action = make('a','btn partner-action','Visit ' + p.name + ' ↗');
     if (preview) action.setAttribute('aria-disabled','true');

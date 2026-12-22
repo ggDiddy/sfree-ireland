@@ -27,3 +27,36 @@
  drawer.addEventListener('click',e=>{if(e.target===drawer||e.target.closest('.rail-head button,a'))drawer.close()});
  mobile.addEventListener('change',arrange);arrange();document.documentElement.classList.add('js-rail');
 })();
+
+// Keyboard and touch shortcut for long pages.
+(()=>{
+ const page=document.querySelector('main');
+ if(!page)return;
+ const btn=document.createElement('button');
+ btn.id='toTop39';btn.type='button';btn.hidden=true;
+ btn.title='Back to top';btn.setAttribute('aria-label','Back to top');
+ btn.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l7-7 7 7M12 5v15"/></svg>';
+ document.body.append(btn);
+ const compact=matchMedia('(max-width:1199px)');
+ let pending=false;
+ function update(){
+  pending=false;
+  const hide=!compact.matches || scrollY<Math.min(420,innerHeight*.65);
+  if(btn.hidden!==hide)btn.hidden=hide;
+  if(hide)return;
+  const r=btn.getBoundingClientRect();
+  if(!r.width)return;
+  const top=r.top+(btn.classList.contains('lift39')?62:0);
+  const x=r.left+r.width/2;
+  const overlap=[top-4,top+22,top+48].some(y=>document.elementsFromPoint(x,y).some(el=>el.closest('.saveHeart,.partner-action,#more,#resetGames,button[type=submit]')));
+  btn.classList.toggle('lift39',overlap);
+ }
+ function queue(){if(!pending){pending=true;requestAnimationFrame(update)}}
+ btn.onclick=()=>{
+  if(!page.hasAttribute('tabindex'))page.tabIndex=-1;
+  page.focus({preventScroll:true});
+  window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ };
+ window.addEventListener('scroll',queue,{passive:true});
+ window.addEventListener('resize',queue);window.addEventListener('pageshow',queue);update();
+})();
