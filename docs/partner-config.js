@@ -6,7 +6,8 @@
 window.slotsFreePartners = [
   {
     id: 'goldenplay',
-    enabled: true,
+    enabled: false,
+    irelandConfirmed: false,
     name: 'GoldenPlay',
     logoPath: 'goldenplay.png',
     reviewPath: 'goldenplay-casino-review.html',
