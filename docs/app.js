@@ -120,7 +120,7 @@ if (studios) {
       const title = normalise(card.querySelector('strong').textContent);
       const values = card.dataset.rates.split(',').filter(rate => !rates.selectedIndex || band(Number(rate)) === rates.selectedIndex);
       card.querySelector('.metrics span').textContent = values.map(x => x + '%').join(' · ');
-      const matched = (!access.value || access.value===(card.dataset.ref?"ref":"demo")) && (!month.value || month.value===card.dataset.month)
+      const matched = (!access.value || access.value===(card.dataset.slug==="3-liberty-eagles"?"review":card.dataset.ref?"ref":"demo")) && (!month.value || month.value===card.dataset.month)
         && (!scope.value || saved.includes(card.dataset.slug)) && values.length && (!kind.value || card.dataset.kind === kind.value)
         && (!vol.value || card.dataset.vol.split('|').includes(vol.value)) && (studio === 'all' || card.dataset.studio === studio) && (title.includes(query) || (compactQuery.length >= 4 && title.replace(/ /g, '').includes(compactQuery)));
       if (matched) count++;

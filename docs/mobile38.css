@@ -6,7 +6,7 @@
 .mobile38 a{font-weight:bold}
 .chart38{background:var(--ink);color:white;border-radius:16px;padding:22px}
 .chart38 div{display:flex;height:18px;border-radius:6px;overflow:hidden;margin:16px 0}
-.chart38 i{width:8%;background:#79e6c6}.chart38 i+i{width:42%;background:#ffb0ca}.chart38 i:last-child{width:50%;background:#d4cbff}
+.chart38 i{width:8%;background:#79e6c6}.chart38 i+i{width:91%;background:#ffb0ca}.chart38 i:last-child{width:1%;background:#d4cbff}
 .chart38 p{display:flex;align-items:center;gap:10px;font-size:16px;margin:9px 0}
 .chart38 strong{background:#79e6c6;color:var(--ink);width:38px;text-align:center;border-radius:5px;flex-shrink:0}
 .chart38 p+p strong{background:#ffb0ca}.chart38 p:last-child strong{background:#d4cbff}

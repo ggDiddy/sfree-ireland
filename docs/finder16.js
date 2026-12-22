@@ -11,7 +11,7 @@
       const terms=clean(params.get('q')).split(' ');
       const compact=terms.filter(t=>t!=='demo').join('');
       rows.forEach((row,i)=>{
-        row.hidden=!((terms.every(t=>matches[i].includes(t)) || (compact.length>=4 && (!terms.includes('demo') || row.dataset.access==='Demo panel') && clean(row.querySelector('h2').textContent).replace(/ /g,'').includes(compact))) &&
+        row.hidden=!((terms.every(t=>matches[i].includes(t)) || (compact.length>=4 && (!terms.includes('demo') || row.dataset.access!=='Review only') && clean(row.querySelector('h2').textContent).replace(/ /g,'').includes(compact))) &&
           ['access','vol','studio','versions'].every(k=>!params.get(k)||params.get(k)===row.dataset[k]));
         if(!row.hidden) count++;
       });
@@ -23,6 +23,10 @@
       apply();
       const target=hashRow();
       if(target){
+        if(['Studio demo','Review only'].includes(target.dataset.access)){
+          location.replace(target.querySelector('h2 a').href);
+          return;
+        }
         if(target.hidden){form.reset();apply()}
         const guide=target.querySelector('.rule31');
         if(guide)guide.open=true;

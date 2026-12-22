@@ -1547,11 +1547,11 @@ function showPair() {
     else image.removeAttribute('src');
     panel.querySelector('small').textContent = g.studio;
     panel.querySelector('h2').textContent = g.name;
-    panel.querySelector('a').href = !g.reference ? values[i]+'.html' : 'all-games.html#'+values[i];
+    panel.querySelector('a').href = values[i]+'.html';
     const [label,explanation]=mechanics42[values[i]];
     panel.querySelector('.rule42 b').textContent=label;
     panel.querySelector('.rule42 p').textContent=explanation;
-    panel.querySelector('a').textContent=g.reference?'Catalogue & studio source →':'Rules and sources →';
+    panel.querySelector('a').textContent=g.reference?'Review & studio source →':'Rules and sources →';
     const fields = panel.querySelectorAll('dd');
     fields[0].textContent = g.rates.join('% · ')+'%'+(values[i]==='starlight-princess-pop'?' (94.47% disputed, see game page)':'');
     fields[1].textContent = g.vol;
