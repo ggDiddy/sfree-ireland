@@ -1,0 +1,59 @@
+.hub30{margin:26px auto 70px;overflow-wrap:anywhere;line-height:1.55}
+.hub30>section+section{margin-top:48px;scroll-margin-top:24px}
+.hub30 h2,.hub30 h3{margin:0;line-height:1.14;letter-spacing:-.04em}
+.hub30 h2{font-size:clamp(29px,3vw,40px)}
+.hub30 h3{font-size:clamp(21px,2vw,26px)}
+.hub30 p{margin:12px 0 18px;max-width:79ch}
+.hub30 a{font-weight:bold;text-underline-offset:3px}
+.hero30,.plot30,.tools30 a,.row30,.hub30 aside,.archive30{background:white;border:var(--line);border-radius:20px;box-shadow:0 4px var(--ink);padding:clamp(18px,2vw,28px)}
+.hero30{background:#ffe284;display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:center;padding:clamp(20px,3.2vw,48px)}
+.hero30 h1{font-size:clamp(42px,5vw,74px);line-height:1;letter-spacing:-.065em;margin:15px 0 18px;max-width:12ch}
+.hero30 small,.row30 small{font:bold 12px Arial;letter-spacing:1px;text-transform:uppercase}
+.hero30 figure{margin:0;border-radius:20px;padding:24px;background:var(--ink);color:white;display:grid;gap:16px;justify-items:center;text-align:center;font-size:16px}
+.hero30 strong{display:block;font:900 38px/1.1 Arial;letter-spacing:-.05em}
+.grid30{display:grid;grid-template-columns:repeat(11,1fr);gap:clamp(4px,.5vw,8px);width:min(100%,260px)}
+.grid30 span,.key30 span:before{display:block;border-radius:50%;aspect-ratio:1;background:#41deaf}
+.grid30 span:nth-last-child(-n+7),.key30 span+span:before{background:#ffe284}
+.key30,.jump30,.foot30{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.key30{font-size:14px;justify-content:center}
+.key30 span:before{content:"";display:inline-block;width:11px;margin-right:6px}
+.jump30{margin-top:24px}
+.jump30 a:first-child,.dl30{background:var(--green);display:inline-block;border:var(--line);border-radius:12px;box-shadow:2px 3px var(--ink);padding:12px 17px;text-decoration:none}
+.plots30,.tools30{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.plot30{display:flex;flex-direction:column;min-width:0}
+.plot30 label{font-size:14px;font-weight:bold;margin:16px 0 0}
+.plot30 select{width:100%;margin-top:5px;border:var(--line);border-radius:12px;font:700 16px Arial;color:var(--ink);background:#fffdf6;padding:11px 8px}
+.bars30{display:grid;flex:1;align-content:space-evenly;gap:6px;margin:17px 0;min-height:145px}
+.bar30{display:grid;align-items:center;grid-template-columns:74px 1fr 51px;gap:6px;font-size:15px}
+.bar30 b{text-align:right;font-variant-numeric:tabular-nums}
+.bar30>div{height:16px;border-radius:6px;background:#ededf3;overflow:hidden}
+.bar30 i{display:block;background:#6653bb;height:100%;border:0;border-radius:0}
+.bar30:nth-child(2) i{background:#008267}
+.bar30 i:before,.bar30 i:after{content:none}
+.plot30 p{font-size:16px;min-height:3.1em}
+.foot30{justify-content:space-between;border-top:1px solid #ccc;padding-top:16px;font-size:15px}
+.hub30 button{font-size:14px;padding:9px 13px}
+.hub30 button:hover{background:#ffe284}
+.hub30 aside,.archive30,.row30{margin-top:20px}
+.hub30 aside{background:#cef7e9}
+.hub30 aside p:last-child,.row30 p{margin-bottom:0}
+.row30{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.row30 h3{margin-top:6px}
+.row30 h3 a{text-decoration:none}
+.row30 h3 a:hover{text-decoration:underline}
+.row30 details{padding:10px 0 0;margin-top:8px;border:0;font-size:15px}
+.row30 details p{margin:10px 0}
+.dl30{flex:none;text-align:center}
+.dl30 small{display:block;margin-top:4px}
+.archive30{background:#e8e1ff}
+.tools30{margin-top:20px}
+.tools30 a{font-weight:400;text-decoration:none}
+.tools30 b{display:block;font-size:21px;letter-spacing:-.04em}
+.tools30 a:hover,.dl30:hover{transform:translateY(-2px)}
+.tools30 a:nth-child(2){background:#ffb8cb}
+.tools30 a:nth-child(3){background:#ffe284}
+.hub30 ol{list-style:none;padding:0}
+.hub30 li{padding:12px 0;border-bottom:1px solid #d6d4cf}
+.hub30 time{display:inline-block;min-width:132px;font-weight:bold}
+@media(max-width:850px){.hero30,.plots30,.tools30{grid-template-columns:1fr}.grid30{max-width:215px}.hero30 h1{max-width:none}.plot30 p{min-height:0}.hero30 figure{padding:18px}}
+@media(max-width:560px){.row30{display:block}.dl30{margin-top:15px;width:100%}.dl30 small{display:inline;margin-left:6px}.hub30 time{display:block}.bar30{grid-template-columns:68px 1fr 45px;font-size:14px}.hub30>section+section{margin-top:36px}}
