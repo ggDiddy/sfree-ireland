@@ -1,0 +1,33 @@
+.r33{line-height:1.5;margin:0 auto 60px}
+.r33 h1{font-size:clamp(38px,5vw,68px);margin:0 0 12px}
+.r33 h2{font-size:clamp(28px,3vw,38px);line-height:1.1;margin:0 0 10px}
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.rhead p{font-size:18px;margin:0}
+.rhead>a,.cards33 a{display:flex;justify-content:space-between;gap:10px;border:var(--line);border-radius:24px;padding:10px 18px;font-weight:700;text-decoration:none;background:var(--green);box-shadow:0 3px var(--ink)}
+.notice33{font-size:15px;margin:22px 0;padding:13px 16px;border-left:5px solid var(--ink);background:#f4efe4}
+.notice33 b{margin-right:8px}
+.cards33{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cards33 article{display:flex;flex-direction:column;background:white;border:var(--line);border-radius:19px;overflow:hidden;box-shadow:0 4px var(--ink)}
+.cards33 .casino-mark{height:126px;border-bottom:var(--line)}
+.cards33 article>div:last-child{padding:20px;display:flex;flex-direction:column;align-items:start;flex:1}
+.cards33 small{background:var(--accent);border-radius:5px;padding:3px 8px;font-size:12px;font-weight:bold}
+.cards33 h2{font-size:30px;margin:10px 0 16px}
+.cards33 p{margin:5px 0 20px}
+.cards33 a{margin-top:auto;align-self:stretch;background:var(--accent)}
+.cards33 a:hover,.rhead>a:hover{background:var(--ink);color:white}
+.r33>section{margin-top:52px;scroll-margin-top:85px}
+.r33 fieldset{margin:0;padding:0;border:none}
+.r33 legend{font-weight:bold;padding:0}
+.r33 label{cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:6px 6px 6px 0;border:var(--line);padding:9px 13px;border-radius:26px;font-weight:bold}
+.r33 label:has(:checked){background:var(--ink);color:white}
+.r33 input{accent-color:var(--green);width:17px;height:17px;margin:0}
+.r33 label:focus-within{outline:3px solid #08795c;outline-offset:2px}
+.r33 [role=status]{font-size:14px;margin:6px 0 18px}
+.line33{display:grid;grid-template-columns:17% repeat(var(--count,3),minmax(0,1fr));border-top:1px solid #babac0}
+.line33 h3,.line33 div{font-size:16px;margin:0;padding:16px 13px;overflow-wrap:anywhere}
+.line33 h3{background:#e8e7f2}
+.line33 div b{display:block;font-size:14px;margin-bottom:4px}
+.line33:last-child{border-bottom:1px solid #babac0}
+#method{max-width:780px;font-size:17px}
+@media(max-width:900px){.cards33{grid-template-columns:1fr}.cards33 article{display:grid;grid-template-columns:32% 1fr}.cards33 .casino-mark{height:100%;border:0;border-right:var(--line)}.line33{grid-template-columns:repeat(var(--count,3),minmax(0,1fr))}.line33 h3{grid-column:1/-1;padding:10px}}
+@media(max-width:640px){.line33,.cards33 article{display:block}.cards33 .casino-mark{height:100px;border:0;border-bottom:var(--line)}.cards33 .casino-mark img{max-width:185px}.line33 div{padding:10px}.r33 label,.r33 button{font-size:14px;padding:10px}.rhead p{font-size:16px}}
