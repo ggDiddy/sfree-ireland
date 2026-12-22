@@ -1112,6 +1112,404 @@ const slotRecords = {
   "reference": true
  }
 };
+const mechanics42 = {
+ "3-cursed-chests-hold-win": [
+  "Pots & meters",
+  "Match each pot to its chest. The red chest starts a coin round with three lives that can refill."
+ ],
+ "arizona-james-and-the-lost-relics": [
+  "Wilds",
+  "A wild has to join a winning group before it becomes a cylinder. Reloads add shots after that first step."
+ ],
+ "big-bass-cluster-catch": [
+  "Clusters",
+  "Look for five connected matching symbols. Five scattered across separate groups do not make one cluster."
+ ],
+ "buried-by-night": [
+  "Wilds",
+  "Trace the VS expansion across a row. It can reach several reels at the same height."
+ ],
+ "coffee-dealer": [
+  "Multipliers",
+  "On a line using a 2× and a 3× coffee reel, add them to get 5×. Leave out reels outside that win."
+ ],
+ "croco-clover": [
+  "Multipliers",
+  "Check whether the crocodile actually joins the paying line. The clover feature follows its own rule."
+ ],
+ "death-becomes-you": [
+  "Wilds",
+  "A qualifying VS can expand vertically. The duel decides which multiplier the reel carries."
+ ],
+ "demonic-dolls": [
+  "Wilds",
+  "Follow the rattles after each move. A multiplier only helps a group that includes the rattle."
+ ],
+ "donny-dough-og": [
+  "Multipliers",
+  "Read the LootLine from left to right. Adding 2 before doubling a total of 3 gives 10. Doubling first would give 8."
+ ],
+ "double-mummy-s-jewels-1000": [
+  "Collectors",
+  "Look at the outer reels for the Eye of Ra and the middle three for money values. They play different roles."
+ ],
+ "dr-zappo": [
+  "Wilds",
+  "Trace the beam past each energy field. A turn in its path changes which paying symbols become wild."
+ ],
+ "eclipse-princess": [
+  "Multipliers",
+  "Mark the central four squares. A cascade can raise the Lunar Zone multiplier, but location still matters."
+ ],
+ "epic-sixsixsix": [
+  "Triggers",
+  "Check the odd-numbered reels for coloured sixes. Resolve any activated wheels from left to right."
+ ],
+ "epic-ze-zeus": [
+  "Multipliers",
+  "Start at the lightning strike and inspect its neighbours. A distant coin falls outside that local effect."
+ ],
+ "fender-bender-clusterbreaker": [
+  "Clusters",
+  "The five-by-five grid stays the same. Check the mode to see which multiplier system follows a cluster."
+ ],
+ "fist-of-destruction-megamultiplier": [
+  "Wilds",
+  "Check whether expanding the fist would make a win. Then trace the fighters it crosses for multiplier changes."
+ ],
+ "genie-triple-wish": [
+  "Pots & meters",
+  "Read the colour first. Blue changes spin count, green affects the last reel and pink expands the layout."
+ ],
+ "ghost-vision": [
+  "Wilds",
+  "Track the symbol type selected by SwitchSpins. Several positions can turn wild together during a respin."
+ ],
+ "great-game-rockies": [
+  "Reveals",
+  "A hunt begins with five shots. A hit can uncover a trap, so counting hits alone misses the outcome."
+ ],
+ "great-game-serengeti": [
+  "Reveals",
+  "The stampede removes lower symbols from the reveal. Check the hunt separately for coins and traps."
+ ],
+ "great-great-ghosts": [
+  "Triggers",
+  "A new money symbol resets the counter to three. From one remaining spin, that means three, not four."
+ ],
+ "grug-make-fire": [
+  "Wilds",
+  "Look above the burning wild. The symbol that occupied each space determines its replacement."
+ ],
+ "hacked-hand-of-anubis": [
+  "Triggers",
+  "Check the new block type before resetting the counter. Only qualifying blocks restore three spins."
+ ],
+ "hellmageddon": [
+  "Ways",
+  "Count eligible coin positions on consecutive reels. Two choices on one reel and three on the next give six paths."
+ ],
+ "le-bandit-hold-win": [
+  "Triggers",
+  "After scoring the lines, combine coins and jackpot markers. Two coins plus one marker reach the threshold."
+ ],
+ "le-clubber": [
+  "Reveals",
+  "Track marked spaces across bonus rounds. The rainbow resolves the accumulated marks."
+ ],
+ "le-football-fan": [
+  "Reveals",
+  "Trace the squares left by a cluster. Count bonus symbols separately when checking the free-spin trigger."
+ ],
+ "le-gift-grabber": [
+  "Reveals",
+  "First locate the marked cells. Then separate coins with values from symbols that modify other prizes."
+ ],
+ "le-hooligan": [
+  "Reveals",
+  "Note the bonus level before reading a rainbow reveal. The board marks tell you where to look."
+ ],
+ "le-prechaun": [
+  "Reveals",
+  "Identify which category the gold clover affects before applying it to the revealed prizes."
+ ],
+ "le-santa-hold-win": [
+  "Triggers",
+  "Score lines first, then count coins and jackpot markers together. Check which rainbow appears."
+ ],
+ "le-sortudo": [
+  "Triggers",
+  "One coin and two jackpot markers reach three together. Check each symbol’s award separately."
+ ],
+ "le-vampire": [
+  "Pots & meters",
+  "Follow the progress bar in the bonus. The fourth level changes rainbow behaviour in the hidden round."
+ ],
+ "lead-for-lunch": [
+  "Wilds",
+  "Pair the chip with the chamber above its reel. A win is required for activation and the chip then turns wild."
+ ],
+ "magic-piggy-og": [
+  "Reveals",
+  "A wild helps complete a line. A revealed stack of notes carries a value of its own."
+ ],
+ "man-vs-ape": [
+  "Wilds",
+  "Trace the VS down its reel. The higher multiplier outcome also places extra wilds elsewhere on the grid."
+ ],
+ "marlin-masters-og": [
+  "Collectors",
+  "Add the values on the marlins collected by the fisherman before applying its multiplier."
+ ],
+ "max-win-machine": [
+  "Paylines",
+  "Start with the leftmost seven. A gap ends the sequence even if another seven follows it."
+ ],
+ "minted-mike": [
+  "Multipliers",
+  "Trace the painted line through the win. A multiplier on a different line does not carry over."
+ ],
+ "nitro-nights": [
+  "Multipliers",
+  "Follow the wild as it nudges, then check the square it reaches. The position carries the multiplier."
+ ],
+ "red-hot-chili-clovers": [
+  "Reveals",
+  "Separate red and gold clovers on the revealed reel. Read each red clover’s displayed value."
+ ],
+ "red-rascal": [
+  "Reveals",
+  "Wait for the pendulum to settle before treating an oversized figure as a coin or a wild."
+ ],
+ "sand-and-ashes": [
+  "Wilds",
+  "After a nudge, retrace each line through the scarab. Moving it can change which lines use its multiplier."
+ ],
+ "starlight-princess-pop": [
+  "Count anywhere",
+  "Count five copies of an ordinary symbol across the three reels. They can be separated by other symbols."
+ ],
+ "supreme-zeus": [
+  "Ways",
+  "Check the pattern formed by bronze, silver or gold coins before counting CoinWays combinations."
+ ],
+ "sweet-bonanza-xmas-2500": [
+  "Count anywhere",
+  "Count eight matching symbols across the grid. After they disappear, count the replacement layout afresh."
+ ],
+ "the-jade-path-hold-win": [
+  "Triggers",
+  "Count three orbs for Hold & Win. Track the regular bonus symbols separately."
+ ],
+ "wicked-grin": [
+  "Multipliers",
+  "Separate a diamond coin’s displayed amount from the factor revealed by a grin."
+ ],
+ "xmas-guardians-megaways": [
+  "Multipliers",
+  "In the bonus, follow the running total after each contributing wild. Its effect can reach a later tumble."
+ ],
+ "10-flaming-bisons": [
+  "Triggers",
+  "Count four bisons for the instant prize even if they do not form a paying line."
+ ],
+ "3-liberty-eagles": [
+  "Pots & meters",
+  "Sort tokens by colour. Each pot leads to its own free-spin round."
+ ],
+ "3-magic-pots": [
+  "Collectors",
+  "Check reels one and six for collectors, then scan the whole grid for instant prizes."
+ ],
+ "bait-n-bank": [
+  "Collectors",
+  "Read coin and jackpot symbols on the outside reels before checking the separate chest feature."
+ ],
+ "bamboo-ways": [
+  "Layout",
+  "Count the open rows first. Three start active and three more can open."
+ ],
+ "big-bam-book": [
+  "Reveals",
+  "A bamboo reveal can produce a regular paying symbol. Check the free-spin progression separately."
+ ],
+ "big-bamboo-2": [
+  "Reveals",
+  "Distinguish ordinary bamboo from the golden feature before interpreting the reveal."
+ ],
+ "big-bite": [
+  "Collectors",
+  "Look for the orcas on reels one and five. Fish and jackpot values sit between them."
+ ],
+ "big-bite-push-ways": [
+  "Collectors",
+  "Check the outer reels for orcas before adding the values of fish and jackpots they collect."
+ ],
+ "candy-blast": [
+  "Multipliers",
+  "Read the meter once for all winning combinations. Extra lives affect a separate part of the feature."
+ ],
+ "cats-of-olympuss": [
+  "Left edge",
+  "Trace coins from the left in both regular play and free spins."
+ ],
+ "diamonds-4-the-win": [
+  "Triggers",
+  "A diamond wild in the centre starts respins. Its location is part of the trigger."
+ ],
+ "dj-cat": [
+  "Multipliers",
+  "Check whether the CD is on an active row before using its stake multiplier."
+ ],
+ "dj-fox": [
+  "Multipliers",
+  "Read the value on the vinyl itself. The meter tracks a separate number."
+ ],
+ "dragon-hopper": [
+  "Wilds",
+  "Check the missing symbol before substituting the dragon. It cannot replace a fire cloud."
+ ],
+ "esqueleto-explosivo": [
+  "Paylines",
+  "Follow one of 17 fixed paths before symbols drop into gaps. The sequel uses a different matching rule."
+ ],
+ "esqueleto-explosivo-2-reborn": [
+  "Ways",
+  "The five reels remain, but the sequel uses 99 ways. The original’s 17 line paths no longer define the matches."
+ ],
+ "fang-city": [
+  "Count anywhere",
+  "Count seven moons across the layout for their attached prizes. Mystery reveals use a separate condition."
+ ],
+ "fire-pig-push-ways": [
+  "Collectors",
+  "Locate cash and jackpots on reels two to five. Check for the pig that collects them."
+ ],
+ "happy-bamboo": [
+  "Reveals",
+  "Look for bamboo during hold and respin rounds as well as on the initial board."
+ ],
+ "hearts-highway": [
+  "Triggers",
+  "Check for four hearts during regular play and free spins. The instant prize rule applies in both."
+ ],
+ "henry-the-ape": [
+  "Layout",
+  "Follow the nudging stacks on reels two to five. Check the two-symbol entry for top symbols."
+ ],
+ "iron-phoenix": [
+  "Layout",
+  "Read the matching symbols first and inspect the separate Phoenix reel afterwards."
+ ],
+ "jaguar-drop": [
+  "Count anywhere",
+  "Six separated matching symbols can qualify. The coins that trigger Free Drops follow another rule."
+ ],
+ "jiggy-s-pot-o-gold": [
+  "Triggers",
+  "Locate the gold frame. Only a bonus symbol inside it starts the four-spin feature."
+ ],
+ "masked-mayhem": [
+  "Layout",
+  "Trace the overlay boundary. A two-by-two square covers four positions, while five by five covers 25."
+ ],
+ "mystery-of-the-nile": [
+  "Reveals",
+  "Count mystery stacks rather than individual cells. Three stacks can start the nudge and reveal."
+ ],
+ "olympus-unleashed": [
+  "Multipliers",
+  "Add the multiplier wilds on the same line. Two 3× wilds on that win contribute 6×."
+ ],
+ "pink-elephants": [
+  "Ways",
+  "Check the six-reel layout and 4,096 ways before comparing the bonus with the sequel."
+ ],
+ "pink-elephants-2-reborn": [
+  "Ways",
+  "The sequel retains 4,096 ways. Look at the mystery scatter for changes to bonus play."
+ ],
+ "power-paws": [
+  "Pots & meters",
+  "Follow winning symbols into the four-level meter. The current level tells you which feature applies."
+ ],
+ "power-vault": [
+  "Collectors",
+  "Start on reels one and three for coins and jackpots, then check the vault stage."
+ ],
+ "razor-shark-jackpots": [
+  "Reveals",
+  "A nudge may expose another golden mystery layer. The first reveal can leave the result unresolved."
+ ],
+ "razor-ways": [
+  "Layout",
+  "Count the lower three rows first. Locked positions above them join the layout only after expansion."
+ ],
+ "red-hot-multipliers": [
+  "Multipliers",
+  "Identify up to three marked symbols, then trace whether the winning line actually uses them."
+ ],
+ "regal-knights": [
+  "Reveals",
+  "Check for a wild after mystery symbols resolve in either the base round or free spins."
+ ],
+ "retro-sweets": [
+  "Wilds",
+  "The candy scatter can fill a gap for an ordinary symbol. Special symbols are excluded."
+ ],
+ "retroverse": [
+  "Wilds",
+  "Mark the wild in the scoring cluster. It stays in that square while other symbols can change."
+ ],
+ "samurai-s-katana": [
+  "Wilds",
+  "Follow the shifted stack, keeping both regular and gamble scatters outside its substitution rule."
+ ],
+ "sea-of-spirits": [
+  "Layout",
+  "Check consecutive reels from the left. Read the frames over the symbols already in those positions."
+ ],
+ "shamrock-saints": [
+  "Pots & meters",
+  "Track base-round tokens in the pot and read the leprechaun’s reveal separately."
+ ],
+ "tarot-treasures": [
+  "Layout",
+  "Look for a split in the hot zone before tracing how a cascade refills the positions."
+ ],
+ "the-grand-show": [
+  "Collectors",
+  "Group instant values and jackpot symbols for collection. The highest paying symbol has its own role."
+ ],
+ "the-great-banker": [
+  "Collectors",
+  "In regular play, check reel five for the collector. The wheel follows a different sequence."
+ ],
+ "tricky-treats": [
+  "Triggers",
+  "The same symbol can substitute or count as a scatter. Three or more trigger free spins."
+ ],
+ "vegas-vault": [
+  "Layout",
+  "Compare the position before and after the vertical shift. Read the final layout after the move."
+ ],
+ "viva-lock-vegas": [
+  "Pots & meters",
+  "Follow instant prizes into the pot above the reels. Check the jackpot pick separately."
+ ],
+ "wild-swarm-2": [
+  "Wilds",
+  "Exclude both scatters and chests when checking sticky or honey wilds."
+ ],
+ "wild-swarm-3-chocolate-eggs": [
+  "Wilds",
+  "A chest cannot be filled in by either a honey wild or a sticky wild."
+ ],
+ "wild-swarm-triple-hive": [
+  "Wilds",
+  "Track the bees separately. Neither kind of wild can substitute for a chest."
+ ]
+};
 let picks = [...document.querySelectorAll('.choice select')];
 const pair=document.querySelector('.pair');
 const third=document.querySelector('#third');
@@ -1150,18 +1548,29 @@ function showPair() {
     panel.querySelector('small').textContent = g.studio;
     panel.querySelector('h2').textContent = g.name;
     panel.querySelector('a').href = !g.reference ? values[i]+'.html' : 'all-games.html#'+values[i];
+    const [label,explanation]=mechanics42[values[i]];
+    panel.querySelector('.rule42 b').textContent=label;
+    panel.querySelector('.rule42 p').textContent=explanation;
+    panel.querySelector('a').textContent=g.reference?'Catalogue & studio source →':'Rules and sources →';
     const fields = panel.querySelectorAll('dd');
     fields[0].textContent = g.rates.join('% · ')+'%'+(values[i]==='starlight-princess-pop'?' (94.47% disputed, see game page)':'');
     fields[1].textContent = g.vol;
     fields[2].textContent = g.rates.map(x => euro.format(100-x)).join(' · ');
   });
+  const active=examples42.find(b=>b.dataset.keys===values.join(','));
+  examples42.forEach(b=>b.setAttribute('aria-pressed',String(b===active)));
+  const lesson=document.getElementById('lesson42');
+  lesson.hidden=!active;
+  sketch.hidden=active!==examples42[0];
+  lesson.textContent=active?.dataset.note||'';
   const overlap = items[0].rates.filter(x => items.slice(1).every(item=>item.rates.some(y => Number(y) === Number(x))));
   document.querySelector('#pairInfo').textContent = new Set(values).size<values.length ? 'Repeated slot. Choose distinct titles to compare.' : overlap.length ? 'Shared RTP versions: '+overlap.join('% · ')+'%.' : 'These slots have no listed RTP percentage in common.';
+  document.getElementById('pairInfo').hidden=pair.classList.contains('only42')&&new Set(values).size===values.length;
   note.textContent = '';
   share.hidden = false;
 }
 function restorePair(){
-  const keys = location.hash.slice(1).split(',');
+  const keys = location.hash ? location.hash.slice(1).split(',') : ['donny-dough-og','eclipse-princess'];
   resize(Object.hasOwn(slotRecords,keys[2])?3:2);
   picks.forEach((p,i) => {if(Object.hasOwn(slotRecords,keys[i])) p.value=keys[i]});
   showPair();
@@ -1177,5 +1586,40 @@ share.onclick = async () => {
   const url = location.href.split('#')[0]+'#'+picks.map(x => x.value).join(',');
   try {await navigator.clipboard.writeText(url);note.textContent='Link copied.'}
   catch {note.textContent=url}
+};
+
+const sketch=document.createElement('section');
+sketch.id='sketch42';
+sketch.hidden=true;
+sketch.innerHTML='<div class="matrix42" aria-hidden="true"></div><div><b>Same five symbols, different positions</b><p role="status"></p><button type="button"></button><small>Illustrative grid · Only the matching rule is shown.</small></div>';
+document.getElementById('lesson42').after(sketch);
+const grid=sketch.querySelector('.matrix42'),switcher=sketch.querySelector('button');
+let joined=false;
+function draw42(){
+ const positions=joined?[3,4,5,7,10]:[0,2,6,8,12];
+ grid.replaceChildren();
+ for(let i=0;i<15;i++){
+  const tile=document.createElement('i');
+  if(positions.includes(i))tile.textContent='●';
+  grid.append(tile);
+ }
+ sketch.querySelector('p').textContent=joined?'All five touch along edges. Both games meet the highlighted condition.':'All five are separate. Only Starlight Princess Pop meets the highlighted condition.';
+ switcher.textContent=joined?'Separate the five dots':'Connect the five dots';
+}
+switcher.onclick=()=>{joined=!joined;draw42()};
+draw42();
+
+const examples42=[...document.querySelectorAll('#examples42 button')];
+document.getElementById('examples42').hidden=false;
+document.getElementById('only42').hidden=false;
+examples42.forEach(btn=>btn.onclick=()=>{
+ const ids=btn.dataset.keys.split(',');
+ resize(ids.length);
+ picks.forEach((select,i)=>select.value=ids[i]);
+ updatePair();
+});
+document.querySelector('#only42 input').onchange=e=>{
+ pair.classList.toggle('only42',e.target.checked);
+ showPair();
 };
 restorePair();

@@ -1,0 +1,27 @@
+#examples42:not([hidden]),.bar42,#only42:not([hidden]){display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#examples42{margin:22px 0 16px}
+#examples42 button,#only42{font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+#examples42 button{background:white;border:2px solid #191a2b;border-radius:26px;padding:10px 15px;min-height:44px;color:#191a2b}
+#examples42 button:hover{background:#ffdf89}
+#examples42 button[aria-pressed=true]{background:#191a2b;color:white}
+.bar42{gap:20px}
+#only42 input{width:20px;height:20px;accent-color:#191a2b;margin:0}
+#only42{min-height:44px}
+#lesson42{padding:16px 20px;background:#fff0c8;border-left:5px solid #191a2b;line-height:1.55}
+.pair .choice{display:flex;flex-direction:column;align-items:stretch}
+.pair .choice a{margin-top:auto;align-self:start}
+.rule42{background:#fffdf7;border:2px solid #191a2b;padding:15px;border-radius:13px;margin:15px 0;line-height:1.45}
+.rule42 b{font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.rule42 p{margin:6px 0 0;font-size:16px;line-height:1.48}
+.pair.only42 dl{display:none}
+.pair .choice dt{margin-top:8px}
+@media(min-width:941px){.pair:not(.triple) .rule42{min-height:162px}}
+@media(max-width:600px){#examples42 b{width:100%}#examples42 button{font-size:14px;padding:8px 11px}.bar42{gap:12px}.pair .choice{padding:15px}.rule42{padding:13px}}
+#sketch42:not([hidden]){display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:18px;border:2px solid #191a2b;border-radius:16px;background:white}
+#sketch42>div+div{flex:1 1 270px;line-height:1.45}
+#sketch42 p{margin:8px 0}
+#sketch42 small{display:block;margin-top:12px}
+#sketch42 button{font:inherit;font-weight:bold;cursor:pointer;background:#82e3c3;border:2px solid #191a2b;border-radius:12px;padding:10px 13px;color:#191a2b}
+.matrix42{display:grid;grid-template-columns:repeat(3,34px);gap:3px;margin:auto}
+.matrix42 i{display:grid;place-items:center;height:30px;background:#ffcf68;border-radius:5px;font:18px sans-serif}
+.matrix42 i:empty{background:#eeedf4}
