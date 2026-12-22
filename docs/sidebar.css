@@ -32,3 +32,16 @@ body:has(#drawer[open]){overflow:hidden}
 .js-rail .compact-head button{display:flex}
 .js-rail #desktop-rail{display:none}
 }
+.rail nav{padding-top:16px;flex:none}
+.rail nav details{border:0;padding:0;margin:0;min-width:0}
+.rail nav summary{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid transparent;border-radius:12px;list-style:none;font:700 15px/20px Arial}
+.rail nav summary::-webkit-details-marker{display:none}
+.rail nav summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;margin:-3px 4px 0 auto;transform:rotate(45deg);transition:transform .18s}
+.rail nav details[open] summary:after{transform:rotate(225deg);margin-top:3px}
+.rail nav summary:hover,.rail nav details[open] summary,.rail nav .section27,.rail nav details:not([open]):has([aria-current],.section27) summary{background:#e2faf1}
+.rail nav .nest27{margin:4px 0 6px 22px;padding-left:7px;border-left:2px solid #d5dedc}
+.rail nav .nest27 a{font-size:14px;gap:8px;padding:9px 5px;margin:2px 0}
+.rail nav .nest27 a svg{width:16px;height:16px;flex:none}
+.rail nav a:focus-visible,.rail nav summary:focus-visible{outline:3px solid #08795f;outline-offset:1px}
+@media(prefers-reduced-motion:no-preference){.rail details[open] .nest27{animation:fold27 .18s ease-out}@keyframes fold27{from{transform:translateY(-5px);opacity:0}}}
+@media(prefers-reduced-motion:reduce){.rail nav summary:after{transition:none}}

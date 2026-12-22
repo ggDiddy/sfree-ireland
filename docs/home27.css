@@ -1,0 +1,37 @@
+.hero+.launches{margin-top:28px;row-gap:16px}
+#games .heading{gap:10px;flex-wrap:wrap}
+#games .intro27{margin:0;color:#505366;font-size:15px}
+#games .studios{display:block;margin:18px 0 0;padding:16px;background:#fff;border:var(--line);border-radius:20px;box-shadow:0 4px var(--ink)}
+.bar27{display:grid;grid-template-columns:minmax(0,1fr) 174px auto;align-items:center;gap:12px}
+#games .bar27 label{margin:0;min-width:0}
+.sr27{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#games .bar27 select,#games #open27,#games .find27{display:flex;align-items:center;gap:10px;height:48px;width:100%;border:var(--line);border-radius:13px;font:700 16px Arial;color:var(--ink);background:#fff;padding:0 13px}
+#games .find27{background:#f7f8fb}
+#games .find27 svg{flex:none}
+#games .find27 input{background:transparent;max-width:none;min-width:0;width:100%;border:0;margin:0;padding:0;font:400 16px Arial;outline:none}
+#games .find27:focus-within{outline:3px solid #078562;outline-offset:2px}
+#games #open27{background:#ffe284;justify-content:center}
+#games #open27[aria-expanded=true]{background:var(--green)}
+.chips27,.help27,.active27,.results27{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px}
+#games .chips27 button{padding:9px 13px;font-size:14px;border:1px solid #ced1db}
+#games .chips27 button[aria-pressed=true]{border-color:var(--ink)}
+#games .chips27 button:hover{border-color:var(--ink);box-shadow:0 2px var(--ink)}
+#games #extra27{margin-top:15px;border-top:1px solid #ddd;padding-top:4px}
+#games #extra27 small,.help27,.active27,.results27{font-size:14px}
+.help27{gap:16px}
+#games #resetGames{height:auto;margin-left:auto;border:0;text-decoration:underline;padding:7px}
+.results27{justify-content:space-between;margin:20px 0 14px}
+.results27 #count{margin:0}
+#games .grid{margin-top:0}
+@media(max-width:720px){
+.hero+.launches{margin-top:23px}
+#games .studios{padding:12px}
+.bar27{grid-template-columns:minmax(0,1fr) auto;gap:9px}
+.bar27 .find27{grid-column:1/-1}
+#games .bar27 select,#games #open27{padding:0 7px;font-size:14px;gap:5px}
+.chips27{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#games .chips27 button{padding:8px 2px;font-size:13px;min-height:40px}
+#games .facets{grid-template-columns:repeat(2,minmax(0,1fr))}
+#games .facets select{padding:0 3px}
+}
+@media(max-width:380px){#games .facets{grid-template-columns:1fr}#open27 svg{display:none}}

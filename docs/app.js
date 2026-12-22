@@ -66,21 +66,36 @@ if (studios) {
     link.classList.remove('release');
     for(const [key,val] of Object.entries(link.dataset)) tile.dataset[key]=val;
     tile.dataset.index=index;
-    tile.dataset.month=link.querySelector('small').textContent.trim().split(' ').pop();
-    tile.dataset.slug=link.getAttribute('href').split('.')[0];
+    tile.dataset.month=link.dataset.ref?"Undated":link.querySelector('small').textContent.trim().split(' ').pop();
+    tile.dataset.slug=link.dataset.slug||link.getAttribute('href').split('.')[0];
     link.replaceWith(tile);
     tile.append(link);
     return tile;
   });
   const more = document.querySelector('#more');
-  const [rates, vol, kind, month, sort, scope] = studios.querySelectorAll('select');
+  const [rates, vol, kind, month, sort, scope] = ['rates','vol','kind','month','sort','scope'].map(id=>document.getElementById(id));  const trigger=document.querySelector('#open27'),box=document.querySelector('#extra27'),active=document.querySelector('.active27'),access=document.querySelector('#access27');
+  const advanced=[rates,vol,kind,month,scope,access];
+  trigger.onclick=()=>{box.hidden=!box.hidden;trigger.setAttribute('aria-expanded',String(!box.hidden))};
+  box.addEventListener('keydown',e=>{if(e.key==='Escape'){trigger.click();trigger.focus()}});
+  function update27(){
+   const selected=advanced.filter(x=>x.value);
+   trigger.querySelector('span').textContent='Filters'+(selected.length?' ('+selected.length+')':'');
+   active.hidden=!(selected.length||search.value||sort.selectedIndex||studios.querySelector('[aria-pressed=true]').dataset.id!=='all');
+   active.querySelector('span').textContent=selected.map(x=>x.options[x.selectedIndex].textContent).join(' · ');
+  }
+
   for(const name of new Set(games.map(t=>t.dataset.month))) month.add(new Option(name,name));
   let saved=[];
   function reorder(){
     const title = c => c.querySelector('strong').textContent;
     games.sort((a,b)=>{
       const diff = Number(a.dataset.index)-Number(b.dataset.index);
-      if(sort.value==='old')return -diff;
+      if(sort.value==='old'||sort.value==='latest'){
+        const refs=Number(!!a.dataset.ref)-Number(!!b.dataset.ref);
+        if(refs)return refs;
+        if(a.dataset.ref)return diff;
+        return sort.value==='old'?-diff:diff;
+      }
       if(sort.value==='az'||sort.value==='za')return title(a).localeCompare(title(b),'en')*(sort.value==='az'?1:-1);
       return diff;
     });
@@ -105,7 +120,7 @@ if (studios) {
       const title = normalise(card.querySelector('strong').textContent);
       const values = card.dataset.rates.split(',').filter(rate => !rates.selectedIndex || band(Number(rate)) === rates.selectedIndex);
       card.querySelector('.metrics span').textContent = values.map(x => x + '%').join(' · ');
-      const matched = (!month.value || month.value===card.dataset.month)
+      const matched = (!access.value || access.value===(card.dataset.ref?"ref":"demo")) && (!month.value || month.value===card.dataset.month)
         && (!scope.value || saved.includes(card.dataset.slug)) && values.length && (!kind.value || card.dataset.kind === kind.value)
         && (!vol.value || card.dataset.vol.split('|').includes(vol.value)) && (studio === 'all' || card.dataset.studio === studio) && (title.includes(query) || (compactQuery.length >= 4 && title.replace(/ /g, '').includes(compactQuery)));
       if (matched) count++;
@@ -114,6 +129,7 @@ if (studios) {
     document.querySelector('#count').textContent = count
       ? 'Showing ' + Math.min(limit, count) + ' of ' + count + (count === 1 ? ' game' : ' games')
       : 'No matches. Try another combination or clear filters.';
+    update27();
     more.hidden = limit >= count;
     more.textContent = 'Show ' + Math.min(12, Math.max(0, count-limit)) + ' more games ↓';
   }
@@ -136,10 +152,10 @@ if (studios) {
       resetResults();
     };
   });
-  for (const select of [rates, vol, kind, month, scope]) select.onchange = resetResults;
+  for (const select of [rates, vol, kind, month, scope, access]) select.onchange = resetResults;
   studios.querySelector('#resetGames').onclick = () => {
-    search.value = ''; sort.selectedIndex=0; reorder();
-    for (const select of [rates, vol, kind, month, scope]) select.selectedIndex = 0;
+    search.focus({preventScroll:true}); search.value = ''; sort.selectedIndex=0; reorder();
+    for (const select of [rates, vol, kind, month, scope, access]) select.selectedIndex = 0;
     studios.querySelector('[data-id="all"]').click();
   };
   sort.onchange = reorder;
