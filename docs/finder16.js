@@ -3,7 +3,7 @@
   if(form){
     const rows=[...document.querySelectorAll('.row16')];
     const clean=t=>t.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-    const matches=rows.map(row=>clean(row.textContent));
+    const matches=rows.map(row=>clean([...row.querySelectorAll(".identity16, :scope > p, :scope > div:nth-child(3), summary, .rule31 p:first-child")].map(n=>n.textContent).join(" ")));
     const hashRow=()=>rows.find(r=>'#'+r.id===location.hash);
     const apply=()=>{
       let count=0;
@@ -24,6 +24,8 @@
       const target=hashRow();
       if(target){
         if(target.hidden){form.reset();apply()}
+        const guide=target.querySelector('.rule31');
+        if(guide)guide.open=true;
         target.scrollIntoView({block:'center'});
       }
     }
