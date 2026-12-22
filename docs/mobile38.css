@@ -1,0 +1,29 @@
+.mobile38{font:18px/1.55 Arial;margin:0 auto 60px;overflow-wrap:anywhere}
+.mobile38 header{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;align-items:center;padding:clamp(18px,3vw,34px);border:var(--line);border-radius:22px;box-shadow:0 4px var(--ink);background:#ffe485}
+.mobile38 h1{font-size:clamp(38px,5vw,65px);margin:12px 0}
+.mobile38 h2{line-height:1.12;font-size:clamp(27px,3vw,37px);margin:32px 0 12px}
+.mobile38 header small{font:bold 12px Arial;letter-spacing:1.4px}
+.mobile38 a{font-weight:bold}
+.chart38{background:var(--ink);color:white;border-radius:16px;padding:22px}
+.chart38 div{display:flex;height:18px;border-radius:6px;overflow:hidden;margin:16px 0}
+.chart38 i{width:8%;background:#79e6c6}.chart38 i+i{width:42%;background:#ffb0ca}.chart38 i:last-child{width:50%;background:#d4cbff}
+.chart38 p{display:flex;align-items:center;gap:10px;font-size:16px;margin:9px 0}
+.chart38 strong{background:#79e6c6;color:var(--ink);width:38px;text-align:center;border-radius:5px;flex-shrink:0}
+.chart38 p+p strong{background:#ffb0ca}.chart38 p:last-child strong{background:#d4cbff}
+.by38{font-size:15px;margin-top:22px}
+#routes,.text38,.by38{max-width:850px;margin-inline:auto}
+.mobile38 section{scroll-margin-top:94px}
+#lookup38:not([hidden]){display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+#lookup38 label{font:bold 15px Arial;flex:1 1 190px}
+#lookup38 input,#lookup38 select,#lookup38 button{display:block;width:100%;font:16px Arial;color:var(--ink);height:46px;padding:0 12px;border:var(--line);border-radius:12px;margin-top:6px;background:white}
+#lookup38 button{width:auto;background:var(--green);font-weight:bold}
+#total38{font-weight:bold;font-size:16px}
+.rows38{max-height:min(480px,59vh);overflow:auto;border:var(--line);border-radius:16px;background:white}
+.rows38>div:not([hidden]){display:grid;grid-template-columns:1fr 1.65fr;gap:12px;padding:15px 19px;border-bottom:1px solid #ccc;font-size:16px}
+.rows38 p{margin:5px 0 0}.rows38 small{display:block;color:#44455c;margin-top:3px}
+.rows38 b{display:inline-block;background:#d6f7ec;border-radius:6px;font-size:14px;padding:2px 8px}
+.rows38 [data-kind="Reference only"] b{background:#ede8ff}
+.mobile38 details{border-bottom:1px solid #bdbcbc}
+.mobile38 summary{font-weight:bold;cursor:pointer;padding:15px 0}
+.mobile38 details p{margin:0 0 14px}
+@media(max-width:740px){.mobile38 header,.rows38>div:not([hidden]){grid-template-columns:1fr}.mobile38{font-size:16px}.chart38{padding:16px}#lookup38 label:first-child{flex-basis:100%}#lookup38 label{min-width:0;flex-basis:145px}}
