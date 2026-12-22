@@ -1,72 +1,104 @@
-// SlotsFree.io — public details only. Do not put credentials here.
-// The games list controls ad placement only, not operator game availability.
-const casinoPartner = {
-  enabled: true,
-  name: 'GoldenPlay',
-  logoPath: 'goldenplay.png',
-  description: 'Online casino and sportsbook. Check eligibility and local restrictions on GoldenPlay before registering.',
-  affiliateUrl: 'https://record.gplaynetopartners.com/_pWtJLbRqyspQmk4VfOXiD2Nd7ZgqdRLk/1/?pg=1&payload=&cid=',
-  termsUrl: '',
-  homepage: true,
-  games: ['man-vs-ape']
-};
-
 (() => {
-  const spot = document.querySelector('#partner');
-  if (!spot) return;
+  'use strict';
+  const spot = document.getElementById('partner');
+  const partners = window.slotsFreePartners;
+  if (!spot || !Array.isArray(partners)) return;
+  const grid = document.getElementById('catalogue');
+  const slug = document.getElementById('loadGame')?.dataset.key;
+  if (!grid && !slug) return;
   const preview = new URLSearchParams(location.search).get('preview') === 'partner';
-  const partner = casinoPartner;
-  const isHttps = value => {
-    try { return new URL(value).protocol === 'https:'; }
-    catch { return false; }
+  const ids = new Set();
+  const placement = slug ? slug.replace(/-/g, '_') : 'home';
+  const https = value => {
+    try {
+      const url = new URL(value);
+      if (url.protocol === 'https:' && !url.username && !url.password) return url;
+    } catch {}
   };
-  const slug = document.querySelector('#loadGame')?.dataset.key;
-  const showHere = slug ? partner.games.includes(slug) : partner.homepage;
-  if (!preview && !(partner.enabled && showHere && partner.name.trim() &&
-    partner.description.trim() && isHttps(partner.affiliateUrl))) return;
-
-  const label = spot.querySelector('.partner-label');
-  const action = spot.querySelector('.partner-action');
-  const terms = spot.querySelector('.partner-terms');
-  const logo = spot.querySelector('.partner-mark');
-  spot.querySelector('h2').textContent = partner.name;
-  spot.querySelector('.partner-description').textContent = partner.description;
-  action.textContent = 'Visit ' + partner.name + ' ↗';
-  logo.textContent = partner.name.slice(0, 2).toUpperCase();
-  if (partner.logoPath) {
-    const img = new Image();
-    img.alt = '';
-    img.onload = () => logo.replaceChildren(img);
-    img.src = partner.logoPath;
+  const make = (tag, cls, text) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text) node.textContent = text;
+    return node;
+  };
+  const external = (link, url) => {
+    link.href = url.href;
+    link.rel = 'sponsored nofollow noopener';
+    link.target = '_blank';
+  };
+  const list = make('div','ad-list37');
+  for (const p of partners) {
+    if (!p || p.enabled !== true || typeof p.id !== 'string' ||
+        !/^[a-z][a-z0-9]{0,31}$/.test(p.id) || ids.has(p.id)) continue;
+    if (grid ? p.homepage !== true : !Array.isArray(p.games) || !p.games.includes(slug)) continue;
+    const dest = https(p.affiliateUrl);
+    if (!dest || typeof p.trackingParam !== 'string' || !/^[a-zA-Z][a-zA-Z0-9_-]*$/.test(p.trackingParam) ||
+        typeof p.name !== 'string' || !p.name.trim() || typeof p.description !== 'string' || !p.description.trim()) continue;
+    const legacy = p.id === 'goldenplay' && dest.hostname === 'record.gplaynetopartners.com' && p.name === 'GoldenPlay';
+    if (p.irelandConfirmed !== true && !(legacy && (grid || slug === 'man-vs-ape'))) continue;
+    ids.add(p.id);
+    const tracking = legacy ? 'sf_' + placement : 'sf_' + p.id + '_' + placement;
+    const card = make('article','ad-card37');
+    const logo = make('div','ad-logo37',p.name.slice(0,2).toUpperCase());
+    logo.setAttribute('aria-hidden','true');
+    if (/^(?:brand\/)?[a-z0-9_-]+\.(?:png|webp|svg|jpe?g)$/i.test(p.logoPath)) {
+      const img = new Image();
+      img.alt = '';
+      img.onload = () => logo.replaceChildren(img);
+      img.src = p.logoPath;
+    }
+    const copy = make('div','ad-copy37');
+    copy.append(make('h2','',p.name),make('p','',p.description));
+    const links = make('div','ad-links37');
+    const action = make('a','btn partner-action','Visit ' + p.name + ' ↗');
+    if (preview) action.setAttribute('aria-disabled','true');
+    else {
+      dest.searchParams.set(p.trackingParam,tracking);
+      external(action,dest);
+      action.dataset.partnerId = p.id;
+      action.dataset.placementId = tracking;
+    }
+    links.append(action);
+    if (/^[a-z0-9-]+\.html$/.test(p.reviewPath)) {
+      const review = make('a','ad-review37','Read our ' + p.name + ' review');
+      review.href = p.reviewPath;
+      links.append(review);
+    }
+    const terms = https(p.termsUrl);
+    if (terms && !preview) {
+      const link = make('a','partner-terms','Terms & conditions ↗');
+      external(link,terms);
+      links.append(link);
+    }
+    card.append(logo,copy,links);
+    list.append(card);
   }
-  terms.hidden = preview || !isHttps(partner.termsUrl);
-  if (!terms.hidden) terms.href = partner.termsUrl;
-  if (preview) {
-    label.textContent = 'PREVIEW ONLY · ADVERTISEMENT · 18+';
-    action.setAttribute('aria-disabled','true');
-  } else {
-    // Placement only. Never copy visitor parameters or identifiers.
-    const destination = new URL(partner.affiliateUrl);
-    const placement = slug ? slug.replace(/-/g, '_') : 'home';
-    destination.searchParams.set('payload', 'sf_' + placement);
-    action.href = destination.href;
-  }
+  if (!list.childElementCount) return;
+  const title = make('div','ad-label37', (preview ? 'PREVIEW ONLY · ' : '') +
+    (list.childElementCount === 1 ? 'ADVERTISEMENT' : 'ADVERTISEMENTS') + ' · 18+');
+  const note = make('div','ad-note37');
+  const disclosure = make('a','','Affiliate disclosure');
+  disclosure.href = 'about.html#disclosure';
+  const support = make('a','','Get support');
+  support.href = 'support.html';
+  note.append('We may earn commission from partner links. ',disclosure,'. Gambling can cause harm. ',support,'.');
+  spot.replaceChildren(title,list,note);
   spot.hidden = false;
-  if (!slug) {
-    const grid = document.querySelector('#catalogue');
+  if (grid) {
     const cards = [...grid.querySelectorAll('.release')];
     const place = () => {
-      const shown = cards.filter(card => !card.hidden);
+      const shown = cards.filter(el => !el.hidden);
       spot.hidden = !shown.length;
+      if (spot.hidden) return;
       const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
-      const next = shown[cols];
-      if (next) grid.insertBefore(spot,next);
-      else grid.append(spot);
+      const next = shown[cols] || null;
+      if (spot.nextElementSibling !== next) grid.insertBefore(spot,next);
     };
-    new ResizeObserver(place).observe(grid);
+    if (window.ResizeObserver) new ResizeObserver(place).observe(grid);
+    else window.addEventListener('resize',place);
     const observer = new MutationObserver(place);
-    for (const card of cards) observer.observe(card, {attributes:true,attributeFilter:['hidden']});
+    for(const card of cards) observer.observe(card,{attributes:true,attributeFilter:['hidden']});
     place();
   }
-  if (location.hash === '#partner') requestAnimationFrame(() => spot.scrollIntoView({block:'center'}));
+  if(location.hash === '#partner') requestAnimationFrame(()=>spot.scrollIntoView({block:'center'}));
 })();

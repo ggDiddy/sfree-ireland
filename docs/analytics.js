@@ -81,8 +81,8 @@
     if(!active)return;
     const link=e.target.closest('a.partner-action[href]');
     if(link && !link.hasAttribute('aria-disabled') && link.protocol==='https:'){
-      const placementId = game ? 'sf_' + game.replace(/-/g,'_') : 'sf_home';
-      send('affiliate_click',{partner_domain:link.hostname,placement:game?'game':'home',game_id:game||'none',placement_id:placementId});
+      const placementId = link.dataset.placementId || (game ? 'sf_' + game.replace(/-/g,'_') : 'sf_home');
+      send('affiliate_click',{partner_id:link.dataset.partnerId || "goldenplay",partner_domain:link.hostname,placement:game?'game':'home',game_id:game||'none',placement_id:placementId});
     }
     if(game && e.target.closest('a[aria-describedby="studioHint"]'))
       send('studio_page_open',{game_id:game});
