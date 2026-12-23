@@ -1,0 +1,34 @@
+.actions47,.quick47,.help47,.switch47:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.actions47 a,.quick47 a,.help47 a{font-weight:bold;text-underline-offset:3px}
+.actions47 button,.actions47 a,.switch47 button,.controls button{min-height:44px}
+.inline47{background:#fffdf6}
+#studioHint,.quick47,.help47{font-size:15px;line-height:1.45}
+#studioHint{margin:18px 0 12px}
+.quick47,.help47{gap:10px 20px}
+.help47{padding:10px 14px;justify-content:space-between}
+#screen{height:min(68dvh,700px)}
+#panel,#example,#figures,#source-note{scroll-margin-top:16px}
+#panel:fullscreen #screen{min-height:0}
+.lesson47{padding:clamp(16px,3vw,25px);background:#fff0bf;border:2px solid #16182a;border-radius:18px;box-shadow:0 4px #16182a;margin:22px 0 32px}
+.lesson47 b{font-size:13px;text-transform:uppercase;letter-spacing:.07em}
+.lesson47 h3{margin:10px 0 16px;font-size:23px;line-height:1.2}
+.switch47 button{background:white}
+.switch47 button[aria-pressed=true]{background:#16182a;color:white}
+.lesson47 strong{display:block;font-size:24px;letter-spacing:-.03em}
+.lesson47 [aria-live]>div{margin-top:16px;padding:14px;background:white;border-radius:12px}
+.lesson47 p{margin:4px 0 0}
+@media(max-width:760px){
+.gamehead{position:relative;text-align:left;align-items:stretch;padding:18px}
+.gamehead .game-cover{position:absolute;width:62px;height:62px;object-fit:contain;right:16px;top:15px;border-radius:8px;margin:0}
+.gamehead .tag{min-height:62px;margin-right:76px;font-size:11px;line-height:1.5}
+.gamehead h1{font-size:clamp(29px,7vw,38px);line-height:1.05;margin:12px 0}
+.gamehead p{font-size:16px;line-height:1.4;margin:12px 0}
+.actions47>*{width:100%;text-align:center;display:block}
+.actions47 a:not(.btn){padding:10px}
+.actions47 .btn{font-size:16px;padding:12px 8px}
+.actions47 [hidden]{display:none}
+.quick47{gap:8px 14px}
+.controls{padding:8px}
+.controls b{flex-basis:100%}
+.switch47 button{padding:8px 12px}
+}
